@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-20T23:07:46.852501+00:00",
-  "record_count": 10091,
-  "market_record_count": 9404,
+  "generated_at": "2026-11-24T03:21:02.226892+00:00",
+  "record_count": 10088,
+  "market_record_count": 9401,
   "cow_record_count": 687,
   "rejected_observations": [
     {
@@ -150035,60 +150035,6 @@
       "issues": [
         "animal_category_not_classifiable",
         "sale_date_in_future"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "d632c3539acdec8c09",
-      "date": "2026-11-20",
-      "market": "Northwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 800.0,
-      "price": 330.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "eb382f49b4b8235457",
-      "date": "2026-11-20",
-      "market": "Northwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 720.0,
-      "price": 340.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "bba312382ba60480b9",
-      "date": "2026-11-20",
-      "market": "Southwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 350.0,
-      "price": 450.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_2940.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
       ],
       "warnings": []
     },
