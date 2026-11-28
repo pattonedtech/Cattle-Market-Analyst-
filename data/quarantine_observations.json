@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-24T03:21:02.226892+00:00",
-  "record_count": 10088,
-  "market_record_count": 9401,
+  "generated_at": "2026-11-28T00:33:59.262697+00:00",
+  "record_count": 10089,
+  "market_record_count": 9402,
   "cow_record_count": 687,
   "rejected_observations": [
     {
@@ -163422,6 +163422,24 @@
       "collection": "records",
       "issues": [
         "animal_category_not_classifiable",
+        "sale_date_in_future"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "f1459452f571a3afa7",
+      "date": "2026-12-02",
+      "market": "Overland Stock Yard",
+      "state": "California",
+      "county": "Kings",
+      "category": "Feeder heifer",
+      "market_timezone": "America/Los_Angeles",
+      "weight": 450.0,
+      "price": 485.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.overlandstockyard.com/lot-listing/769/mr",
+      "collection": "records",
+      "issues": [
         "sale_date_in_future"
       ],
       "warnings": []
