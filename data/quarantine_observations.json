@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:57:59.108933+00:00",
-  "record_count": 10809,
-  "market_record_count": 10118,
+  "generated_at": "2026-12-08T05:42:13.928047+00:00",
+  "record_count": 10881,
+  "market_record_count": 10190,
   "cow_record_count": 691,
   "rejected_observations": [
     {
@@ -163445,96 +163445,6 @@
       "warnings": []
     },
     {
-      "id": "26635b00e5ad4799b9",
-      "date": "2026-12-04",
-      "market": "Northwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 700.0,
-      "price": 340.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "3da92026c3de720a99",
-      "date": "2026-12-04",
-      "market": "Northwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 910.0,
-      "price": 295.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "e30d4c2225a5321cb0",
-      "date": "2026-12-04",
-      "market": "Northwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder heifer",
-      "market_timezone": null,
-      "weight": 790.0,
-      "price": 300.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "3bee03828716a9a7aa",
-      "date": "2026-12-04",
-      "market": "Southwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 350.0,
-      "price": 435.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_2940.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "618e266f0e8cbabe6a",
-      "date": "2026-12-04",
-      "market": "Southwest Direct Cattle Report (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 325.0,
-      "price": 478.0,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_2940.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
-      ],
-      "warnings": []
-    },
-    {
       "id": "000ff8206d295c83cc",
       "date": "2026-12-16",
       "market": "Overland Stock Yard",
@@ -176958,6 +176868,1550 @@
         "sale_date_in_future"
       ],
       "warnings": []
+    },
+    {
+      "id": "05d4ebd7d77f939dee",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 215.0,
+      "price": 192.5,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "05dbb2c4c8c06b34f1",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 117.0,
+      "price": 221.75,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "068c1f8eb320c58833",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 205.0,
+      "price": 163.66,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "0c5716964997192fc1",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 160.0,
+      "price": 245.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "0e28b7d44ca0a4be81",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 150.0,
+      "price": 265.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "0f915e24a5b38b6c11",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 122.0,
+      "price": 195.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "0faa14999f5a1efc57",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 135.0,
+      "price": 155.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "0fb1988f4e92f330bd",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 225.0,
+      "price": 170.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "104617d8cf40ee5e10",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 175.0,
+      "price": 121.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "14b13ec7ab663d329a",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 109.0,
+      "price": 230.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "1741d0600232029e83",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 199.0,
+      "price": 137.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "17780a19d0b81de908",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 235.0,
+      "price": 133.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "19115099c1fcd60aa5",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 135.0,
+      "price": 140.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "19525bfa3590a0232d",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 128.0,
+      "price": 201.42,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "1b36864ce7fe58ac18",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 111.0,
+      "price": 166.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "1c02eac41deb2d364b",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 220.0,
+      "price": 106.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "229fb967a4668211a2",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 117.0,
+      "price": 143.88,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "3130e6a93b3ad88d37",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 179.0,
+      "price": 134.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "39437283f4e8f31986",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 162.0,
+      "price": 130.62,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "3ac22afc387fb14ed4",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 106.0,
+      "price": 295.15,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "3d7013e7d0d9282644",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 983.0,
+      "price": 2850.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified",
+        "unusual_cwt_price_review_source"
+      ]
+    },
+    {
+      "id": "3e16eca53ddfc3835e",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 216.0,
+      "price": 108.86,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "3f2924d1056275057c",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 100.0,
+      "price": 95.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "3fa659c4803a5ee732",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 170.0,
+      "price": 152.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "4555c4cad61c93b19e",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 255.0,
+      "price": 107.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "4c0f94a72a505c64e4",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 156.0,
+      "price": 146.6,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "4d85f5b0fc080c7267",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 221.0,
+      "price": 124.26,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "568b07eee23851623a",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 139.0,
+      "price": 133.16,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "591b273114ddda91cd",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 124.0,
+      "price": 230.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "617722bc4ba4ed701d",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 270.0,
+      "price": 127.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "6316c043573e2479f2",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 125.0,
+      "price": 182.02,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "6e6cb0bf1673e5fc3c",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 205.0,
+      "price": 135.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "7419d983939f2b45a9",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 142.0,
+      "price": 104.13,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "7426eae4705969f615",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 927.0,
+      "price": 312.5,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "81aafa1a83241d68c6",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 116.0,
+      "price": 222.81,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "8245451544970ef3b8",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 245.0,
+      "price": 101.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "955f1a3d829764cf32",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 115.0,
+      "price": 292.16,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "95f2d27587a1f091ee",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 104.0,
+      "price": 243.23,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "9acf0a574ddb60b73e",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 180.0,
+      "price": 188.65,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "9ba1950e0c8da2c6d5",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 160.0,
+      "price": 120.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "9e36af24b7ebba51a1",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 165.0,
+      "price": 137.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "9eb9e89e2f9ddf0455",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 177.0,
+      "price": 214.95,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "a1b3a82111ecf96c6a",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 123.0,
+      "price": 284.51,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "a7b933a7490c12cb3e",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 210.0,
+      "price": 137.63,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "ac0eafbb153b5da81e",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 113.0,
+      "price": 282.6,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "ae099e031b9ad6498a",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 116.0,
+      "price": 265.69,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "b3cc046f7f37e9fbb4",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 102.0,
+      "price": 306.23,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "b4113756a03f728b4e",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 325.0,
+      "price": 105.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "b47573fd647d2597d4",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 182.0,
+      "price": 134.05,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "cfa30811dbb1d99795",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 179.0,
+      "price": 205.59,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "cfdf6881b18cb84e8c",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 156.0,
+      "price": 173.36,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "d1a1c8a304d66fdaa8",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 138.0,
+      "price": 245.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "d8cab1b4a42180e985",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 174.0,
+      "price": 130.71,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "da41919977f68b5fe7",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 161.0,
+      "price": 150.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "df252a9161983e1456",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 172.0,
+      "price": 135.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "e09c394a1c8d00887d",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 138.0,
+      "price": 111.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "e32772dfe99e4f533f",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 141.0,
+      "price": 263.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "e46bed1274c14934d1",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 126.0,
+      "price": 96.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "e95f1b3856066af1f7",
+      "date": "2026-12-07",
+      "market": "Montana Weekly Livestock Auction Summary (USDA)",
+      "state": "Montana",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 140.0,
+      "price": 127.58,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_1778.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "010973caa5123233e1",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 831.0,
+      "price": 257.5,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "04375a53be14c04f81",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 160.0,
+      "price": 360.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "0c972cc37c329a920a",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 245.0,
+      "price": 317.5,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "111d543793cd66a00a",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 1335.0,
+      "price": 3458.05,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified",
+        "unusual_cwt_price_review_source"
+      ]
+    },
+    {
+      "id": "19e6c2857a3f1b6aa1",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 335.0,
+      "price": 375.3,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "25706c09baa0cca6bd",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 235.0,
+      "price": 265.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "25bce6b86a3384e18c",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 140.0,
+      "price": 330.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "3bd047ab77b6b99e91",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 224.0,
+      "price": 340.42,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "4060e14766c16e4548",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 243.0,
+      "price": 104.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "49904ad7f8799b2b6c",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 188.0,
+      "price": 254.25,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "87ead8fce2357185a9",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 150.0,
+      "price": 220.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "8c6c3ab11651bdb5f7",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 254.0,
+      "price": 372.59,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "9da1ba2e4e26d4ad3e",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 1238.0,
+      "price": 2327.27,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified",
+        "unusual_cwt_price_review_source"
+      ]
+    },
+    {
+      "id": "a5ace5311bf30f92dd",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 143.0,
+      "price": 159.26,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "c4754d24ffa5c3c504",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 116.0,
+      "price": 235.44,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "cb336021c44727b9ae",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 104.0,
+      "price": 250.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "e295b70b088e357115",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 111.0,
+      "price": 191.78,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified"
+      ]
+    },
+    {
+      "id": "f53af6f029a79f26eb",
+      "date": "2026-12-07",
+      "market": "Utah Weekly Cattle Auction Summary (USDA)",
+      "state": "Utah",
+      "county": null,
+      "category": "Bred heifer",
+      "market_timezone": null,
+      "weight": 1295.0,
+      "price": 2650.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_2039.pdf",
+      "collection": "records",
+      "issues": [
+        "category_unit_mismatch"
+      ],
+      "warnings": [
+        "county_not_identified",
+        "unusual_cwt_price_review_source"
+      ]
     },
     {
       "id": "6ad5f8cc580f4612a1",
