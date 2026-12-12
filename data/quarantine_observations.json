@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:42:13.928047+00:00",
-  "record_count": 10881,
-  "market_record_count": 10190,
+  "generated_at": "2026-12-12T08:48:10.120126+00:00",
+  "record_count": 10883,
+  "market_record_count": 10192,
   "cow_record_count": 691,
   "rejected_observations": [
     {
@@ -178412,6 +178412,43 @@
         "county_not_identified",
         "unusual_cwt_price_review_source"
       ]
+    },
+    {
+      "id": "57b1f9ec8b1d725ee6",
+      "date": "2026-12-16",
+      "market": "Overland Stock Yard",
+      "state": "California",
+      "county": "Kings",
+      "category": "Feeder steer",
+      "market_timezone": "America/Los_Angeles",
+      "weight": 400.0,
+      "price": 400.0,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.overlandstockyard.com/lot-listing/776/mr",
+      "collection": "records",
+      "issues": [
+        "sale_date_in_future"
+      ],
+      "warnings": []
+    },
+    {
+      "id": "e029ddd4db72c67c2e",
+      "date": "2026-12-16",
+      "market": "Overland Stock Yard",
+      "state": "California",
+      "county": "Kings",
+      "category": "Other",
+      "market_timezone": "America/Los_Angeles",
+      "weight": 450.0,
+      "price": 397.5,
+      "price_unit": "USD/cwt",
+      "source_url": "https://www.overlandstockyard.com/lot-listing/776/mr",
+      "collection": "records",
+      "issues": [
+        "animal_category_not_classifiable",
+        "sale_date_in_future"
+      ],
+      "warnings": []
     },
     {
       "id": "6ad5f8cc580f4612a1",
