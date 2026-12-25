@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:11:06.230824+00:00",
-  "record_count": 11694,
-  "market_record_count": 11001,
+  "generated_at": "2026-12-25T21:58:39.048287+00:00",
+  "record_count": 11693,
+  "market_record_count": 11000,
   "cow_record_count": 693,
   "rejected_observations": [
     {
@@ -178447,24 +178447,6 @@
       "issues": [
         "animal_category_not_classifiable",
         "sale_date_in_future"
-      ],
-      "warnings": []
-    },
-    {
-      "id": "981a28402118b485da",
-      "date": "2026-12-18",
-      "market": "Cattle Country Video Auction (USDA)",
-      "state": null,
-      "county": null,
-      "category": "Feeder steer",
-      "market_timezone": null,
-      "weight": 680.0,
-      "price": 369.5,
-      "price_unit": "USD/cwt",
-      "source_url": "https://www.ams.usda.gov/mnreports/ams_3241.pdf",
-      "collection": "records",
-      "issues": [
-        "market_timezone_unverified"
       ],
       "warnings": []
     },
