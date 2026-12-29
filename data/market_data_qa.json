@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T21:58:44.340687+00:00",
+  "generated_at": "2026-12-29T01:07:16.580266+00:00",
   "policy": "Only source-linked observations passing structural, geographic, unit, date, and price checks are published. Rejected rows are listed with source URLs and reason codes; regional reports are not assigned to a yard or county.",
   "market_observations": {
-    "accepted": 20997,
+    "accepted": 21037,
     "rejected": 11000
   },
   "cow_market_observations": {
@@ -17,7 +17,7 @@
     "accepted_by_geography_method": {
       "regional_report_unassigned": 279,
       "source_report_state_only": 6977,
-      "verified_market_registry": 13741
+      "verified_market_registry": 13781
     },
     "accepted_by_county": {
       "Arizona / Pima": 3726,
@@ -26,7 +26,7 @@
       "California / Tulare": 56,
       "Idaho / Cassia": 379,
       "Idaho / Idaho": 569,
-      "Idaho / Jerome": 56,
+      "Idaho / Jerome": 96,
       "Idaho / Twin Falls": 30,
       "Montana / County not identified": 2136,
       "Nevada / Churchill": 2074,
@@ -47,7 +47,7 @@
   "accepted_by_state": {
     "Arizona": 3726,
     "California": 3073,
-    "Idaho": 1034,
+    "Idaho": 1074,
     "Montana": 2136,
     "Nevada": 2074,
     "New Mexico": 6759,
@@ -75,7 +75,7 @@
     "Northwest Livestock Commission": 35,
     "Overland Stock Yard": 2908,
     "Overland Stockyard (USDA)": 50,
-    "Producers Livestock Jerome, ID": 56,
+    "Producers Livestock Jerome, ID": 96,
     "Producers Livestock Vale, OR": 91,
     "Ranchers Choice Stockyard": 59,
     "Roswell Livestock Auction (USDA)": 1287,
@@ -92,8 +92,8 @@
     "Bull": 945,
     "Corriente cattle (unclassified)": 8,
     "Cull cow": 3580,
-    "Feeder heifer": 6297,
-    "Feeder steer": 10159,
+    "Feeder heifer": 6319,
+    "Feeder steer": 10177,
     "Replacement heifer": 8
   },
   "accepted_by_record_type": {
@@ -101,7 +101,7 @@
     "published_lot_highlight": 13,
     "published_price_range": 129,
     "published_weight_class_range": 2624,
-    "third_party_auction_weighted_average": 269,
+    "third_party_auction_weighted_average": 309,
     "usda_auction": 3900,
     "usda_direct_trade": 34,
     "usda_state_summary": 6738,
@@ -170,7 +170,7 @@
     "Northwest Livestock Commission, Umatilla County, Oregon": 35,
     "Overland Stock Yard, Kings County, California": 2908,
     "Overland Stockyard (USDA), Kings County, California": 50,
-    "Producers Livestock Jerome, ID, Jerome County, Idaho": 56,
+    "Producers Livestock Jerome, ID, Jerome County, Idaho": 96,
     "Producers Livestock Vale, OR, Malheur County, Oregon": 91,
     "Ranchers Choice Stockyard, San Benito County, California": 59,
     "Roswell Livestock Auction (USDA), Chaves County, New Mexico": 1287,
@@ -185,7 +185,7 @@
   },
   "accepted_by_source": {
     "Burley Livestock Auction": 361,
-    "Cattle Channel (sale report)": 269,
+    "Cattle Channel (sale report)": 309,
     "Cattlemen's Livestock Auction - Belen": 8,
     "Cottonwood Livestock Auction": 569,
     "Fallon Livestock": 2074,
@@ -198,7 +198,7 @@
   "accepted_by_source_domain": {
     "belenlivestockauction.com": 8,
     "burleylivestock.auction": 361,
-    "cattlechannel.com": 269,
+    "cattlechannel.com": 309,
     "cottonwoodlivestock.com": 569,
     "rancherschoicestockyard.com": 59,
     "www.ams.usda.gov": 10967,
@@ -218,7 +218,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:32.541204+00:00"
+      "last_success_at": "2026-12-29T01:07:03.211135+00:00"
     },
     "burleylivestock.auction": {
       "requests": 2,
@@ -230,7 +230,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:18.745890+00:00"
+      "last_success_at": "2026-12-29T01:06:39.938491+00:00"
     },
     "cattlechannel.com": {
       "requests": 45,
@@ -242,7 +242,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:36.934627+00:00"
+      "last_success_at": "2026-12-29T01:07:06.758272+00:00"
     },
     "cottonwoodlivestock.com": {
       "requests": 4,
@@ -254,7 +254,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:21.684261+00:00"
+      "last_success_at": "2026-12-29T01:06:43.290821+00:00"
     },
     "rancherschoicestockyard.com": {
       "requests": 19,
@@ -266,7 +266,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:25.886858+00:00"
+      "last_success_at": "2026-12-29T01:06:54.689160+00:00"
     },
     "www.ams.usda.gov": {
       "requests": 26,
@@ -278,7 +278,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:31.936552+00:00"
+      "last_success_at": "2026-12-29T01:07:02.838471+00:00"
     },
     "www.fallonlivestock.com": {
       "requests": 2,
@@ -290,7 +290,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:37.503269+00:00"
+      "last_success_at": "2026-12-29T01:07:07.309637+00:00"
     },
     "www.maranastockyards.com": {
       "requests": 1,
@@ -302,7 +302,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:26.118089+00:00"
+      "last_success_at": "2026-12-29T01:06:54.900151+00:00"
     },
     "www.maranastockyards.us": {
       "requests": 1,
@@ -314,7 +314,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:26.574247+00:00"
+      "last_success_at": "2026-12-29T01:06:55.403728+00:00"
     },
     "www.overlandstockyard.com": {
       "requests": 11,
@@ -326,7 +326,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:14.828283+00:00"
+      "last_success_at": "2026-12-29T01:06:35.370987+00:00"
     },
     "www.roswelllivestockauction.com": {
       "requests": 1,
@@ -338,7 +338,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:32.245244+00:00"
+      "last_success_at": "2026-12-29T01:07:02.939765+00:00"
     },
     "www.visalialivestock.com": {
       "requests": 3,
@@ -350,7 +350,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-25T21:58:17.857048+00:00"
+      "last_success_at": "2026-12-29T01:06:38.259188+00:00"
     }
   },
   "source_registry": [
