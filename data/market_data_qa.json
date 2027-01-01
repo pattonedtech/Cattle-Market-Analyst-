@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-29T01:07:16.580266+00:00",
+  "generated_at": "2027-01-01T22:47:14.422682+00:00",
   "policy": "Only source-linked observations passing structural, geographic, unit, date, and price checks are published. Rejected rows are listed with source URLs and reason codes; regional reports are not assigned to a yard or county.",
   "market_observations": {
-    "accepted": 21037,
+    "accepted": 21054,
     "rejected": 11000
   },
   "cow_market_observations": {
@@ -11,13 +11,13 @@
     "rejected": 693
   },
   "geographic_quality": {
-    "market_records_missing_state": 279,
-    "market_records_missing_county": 7256,
+    "market_records_missing_state": 281,
+    "market_records_missing_county": 7258,
     "market_records_with_warnings": 7853,
     "accepted_by_geography_method": {
-      "regional_report_unassigned": 279,
+      "regional_report_unassigned": 281,
       "source_report_state_only": 6977,
-      "verified_market_registry": 13781
+      "verified_market_registry": 13796
     },
     "accepted_by_county": {
       "Arizona / Pima": 3726,
@@ -27,7 +27,7 @@
       "Idaho / Cassia": 379,
       "Idaho / Idaho": 569,
       "Idaho / Jerome": 96,
-      "Idaho / Twin Falls": 30,
+      "Idaho / Twin Falls": 45,
       "Montana / County not identified": 2136,
       "Nevada / Churchill": 2074,
       "New Mexico / Chaves": 1287,
@@ -38,7 +38,7 @@
       "Oregon / Linn": 39,
       "Oregon / Malheur": 91,
       "Oregon / Umatilla": 35,
-      "Unassigned / County not identified": 279,
+      "Unassigned / County not identified": 281,
       "Utah / County not identified": 1106,
       "Washington / County not identified": 239,
       "Wyoming / County not identified": 406
@@ -47,12 +47,12 @@
   "accepted_by_state": {
     "Arizona": 3726,
     "California": 3073,
-    "Idaho": 1074,
+    "Idaho": 1089,
     "Montana": 2136,
     "Nevada": 2074,
     "New Mexico": 6759,
     "Oregon": 165,
-    "Regional / unassigned": 279,
+    "Regional / unassigned": 281,
     "Utah": 1106,
     "Washington": 239,
     "Wyoming": 406
@@ -71,7 +71,7 @@
     "Montana Weekly Livestock Auction Summary (USDA)": 1909,
     "New Mexico Weekly Cattle Summary (USDA)": 3090,
     "Northern Livestock Video Auction (USDA)": 78,
-    "Northwest Direct Cattle Report (USDA)": 14,
+    "Northwest Direct Cattle Report (USDA)": 16,
     "Northwest Livestock Commission": 35,
     "Overland Stock Yard": 2908,
     "Overland Stockyard (USDA)": 50,
@@ -82,7 +82,7 @@
     "Santa Teresa Livestock Auction (USDA)": 106,
     "Southwest Direct Cattle Report (USDA)": 20,
     "Toppenish Livestock Commission (USDA)": 239,
-    "Twin Falls Livestock Commission": 30,
+    "Twin Falls Livestock Commission": 45,
     "Utah Weekly Cattle Auction Summary (USDA)": 1106,
     "Visalia Livestock Market": 56,
     "Western Video Market (USDA)": 145,
@@ -92,8 +92,8 @@
     "Bull": 945,
     "Corriente cattle (unclassified)": 8,
     "Cull cow": 3580,
-    "Feeder heifer": 6319,
-    "Feeder steer": 10177,
+    "Feeder heifer": 6329,
+    "Feeder steer": 10184,
     "Replacement heifer": 8
   },
   "accepted_by_record_type": {
@@ -101,9 +101,9 @@
     "published_lot_highlight": 13,
     "published_price_range": 129,
     "published_weight_class_range": 2624,
-    "third_party_auction_weighted_average": 309,
+    "third_party_auction_weighted_average": 324,
     "usda_auction": 3900,
-    "usda_direct_trade": 34,
+    "usda_direct_trade": 36,
     "usda_state_summary": 6738,
     "usda_video_regional": 295,
     "video_lot_contract": 2908
@@ -166,7 +166,7 @@
     "Montana Weekly Livestock Auction Summary (USDA), Montana (county not identified)": 1909,
     "New Mexico Weekly Cattle Summary (USDA), New Mexico (county not identified)": 3090,
     "Northern Livestock Video Auction (USDA) \u2014 Multi-state Western and North Central (state/county not assigned)": 78,
-    "Northwest Direct Cattle Report (USDA) \u2014 Northwest Region (WA/OR/ID/UT) (state/county not assigned)": 14,
+    "Northwest Direct Cattle Report (USDA) \u2014 Northwest Region (WA/OR/ID/UT) (state/county not assigned)": 16,
     "Northwest Livestock Commission, Umatilla County, Oregon": 35,
     "Overland Stock Yard, Kings County, California": 2908,
     "Overland Stockyard (USDA), Kings County, California": 50,
@@ -177,7 +177,7 @@
     "Santa Teresa Livestock Auction (USDA), Do\u00f1a Ana County, New Mexico": 106,
     "Southwest Direct Cattle Report (USDA) \u2014 Southwest Region (AZ/CA/NV) (state/county not assigned)": 20,
     "Toppenish Livestock Commission (USDA), Washington (county not identified)": 239,
-    "Twin Falls Livestock Commission, Twin Falls County, Idaho": 30,
+    "Twin Falls Livestock Commission, Twin Falls County, Idaho": 45,
     "Utah Weekly Cattle Auction Summary (USDA), Utah (county not identified)": 1106,
     "Visalia Livestock Market, Tulare County, California": 56,
     "Western Video Market (USDA) \u2014 Multi-state Western Region (AZ/CA/ID/NV/OR/UT/WA) (state/county not assigned)": 145,
@@ -185,23 +185,23 @@
   },
   "accepted_by_source": {
     "Burley Livestock Auction": 361,
-    "Cattle Channel (sale report)": 309,
+    "Cattle Channel (sale report)": 324,
     "Cattlemen's Livestock Auction - Belen": 8,
     "Cottonwood Livestock Auction": 569,
     "Fallon Livestock": 2074,
     "Marana Stockyards": 3726,
     "Overland Stock Yard": 2908,
     "Ranchers Choice Stockyard": 59,
-    "USDA AMS Market News": 10967,
+    "USDA AMS Market News": 10969,
     "Visalia Livestock Market": 56
   },
   "accepted_by_source_domain": {
     "belenlivestockauction.com": 8,
     "burleylivestock.auction": 361,
-    "cattlechannel.com": 309,
+    "cattlechannel.com": 324,
     "cottonwoodlivestock.com": 569,
     "rancherschoicestockyard.com": 59,
-    "www.ams.usda.gov": 10967,
+    "www.ams.usda.gov": 10969,
     "www.fallonlivestock.com": 2074,
     "www.maranastockyards.us": 3726,
     "www.overlandstockyard.com": 2908,
@@ -218,7 +218,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:07:03.211135+00:00"
+      "last_success_at": "2027-01-01T22:47:02.059467+00:00"
     },
     "burleylivestock.auction": {
       "requests": 2,
@@ -230,7 +230,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:39.938491+00:00"
+      "last_success_at": "2027-01-01T22:46:42.768235+00:00"
     },
     "cattlechannel.com": {
       "requests": 45,
@@ -242,7 +242,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:07:06.758272+00:00"
+      "last_success_at": "2027-01-01T22:47:05.298483+00:00"
     },
     "cottonwoodlivestock.com": {
       "requests": 4,
@@ -254,7 +254,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:43.290821+00:00"
+      "last_success_at": "2027-01-01T22:46:46.311098+00:00"
     },
     "rancherschoicestockyard.com": {
       "requests": 19,
@@ -266,7 +266,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:54.689160+00:00"
+      "last_success_at": "2027-01-01T22:46:54.276139+00:00"
     },
     "www.ams.usda.gov": {
       "requests": 26,
@@ -278,7 +278,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:07:02.838471+00:00"
+      "last_success_at": "2027-01-01T22:47:01.640812+00:00"
     },
     "www.fallonlivestock.com": {
       "requests": 2,
@@ -290,7 +290,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:07:07.309637+00:00"
+      "last_success_at": "2027-01-01T22:47:05.930955+00:00"
     },
     "www.maranastockyards.com": {
       "requests": 1,
@@ -302,7 +302,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:54.900151+00:00"
+      "last_success_at": "2027-01-01T22:46:54.467823+00:00"
     },
     "www.maranastockyards.us": {
       "requests": 1,
@@ -314,7 +314,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:55.403728+00:00"
+      "last_success_at": "2027-01-01T22:46:54.976941+00:00"
     },
     "www.overlandstockyard.com": {
       "requests": 11,
@@ -326,7 +326,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:35.370987+00:00"
+      "last_success_at": "2027-01-01T22:46:38.159082+00:00"
     },
     "www.roswelllivestockauction.com": {
       "requests": 1,
@@ -338,7 +338,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:07:02.939765+00:00"
+      "last_success_at": "2027-01-01T22:47:01.768438+00:00"
     },
     "www.visalialivestock.com": {
       "requests": 3,
@@ -350,7 +350,7 @@
       "last_error": null,
       "last_failure_url": null,
       "last_failure_at": null,
-      "last_success_at": "2026-12-29T01:06:38.259188+00:00"
+      "last_success_at": "2027-01-01T22:46:41.301064+00:00"
     }
   },
   "source_registry": [

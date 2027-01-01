@@ -1,7 +1,7 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-29T01:07:09.922646+00:00",
-  "record_count": 21037,
+  "generated_at": "2027-01-01T22:47:08.080126+00:00",
+  "record_count": 21054,
   "cow_record_count": 949,
   "sources": [
     {
@@ -722414,6 +722414,531 @@
       "qa_warnings": []
     },
     {
+      "id": "1032fa26621579085f",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 565.0,
+      "price": 335.0,
+      "price_low": 335.0,
+      "price_high": 335.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 500-599 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 500,
+      "benchmark_weight_high": 599,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|500|599",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "23941168d67e145a17",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "Not specified",
+      "weight": 420.0,
+      "price": 273.81,
+      "price_low": 273.81,
+      "price_high": 273.81,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 400-499 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 400,
+      "benchmark_weight_high": 499,
+      "benchmark_key": "Feeder steer|USD/cwt|Idaho|third_party_auction_weighted_average|400|499",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "4c36630aa7d41b1d6b",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 827.5,
+      "price": 271.0,
+      "price_low": 271.0,
+      "price_high": 271.0,
+      "head": 2,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 800-899 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 800,
+      "benchmark_weight_high": 899,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|800|899",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "595b31fcb3e138d6c8",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 1155.0,
+      "price": 178.0,
+      "price_low": 178.0,
+      "price_high": 178.0,
+      "head": 3,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 1100-1199 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 1100,
+      "benchmark_weight_high": 1199,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|1100|1199",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "b4ca645f0d6eb3fd34",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 735.0,
+      "price": 285.0,
+      "price_low": 285.0,
+      "price_high": 285.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 700-799 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 700,
+      "benchmark_weight_high": 799,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|700|799",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "b9869ec5fa055a5ec6",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "Not specified",
+      "weight": 860.0,
+      "price": 245.0,
+      "price_low": 245.0,
+      "price_high": 245.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 800-899 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 800,
+      "benchmark_weight_high": 899,
+      "benchmark_key": "Feeder steer|USD/cwt|Idaho|third_party_auction_weighted_average|800|899",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "bfc99a9b1412ac7213",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 625.0,
+      "price": 175.0,
+      "price_low": 175.0,
+      "price_high": 175.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 600-699 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 600,
+      "benchmark_weight_high": 699,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|600|699",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "d3923c6a32a8c0d562",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "Not specified",
+      "weight": 1005.0,
+      "price": 150.0,
+      "price_low": 150.0,
+      "price_high": 150.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 1000-1099 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 1000,
+      "benchmark_weight_high": 1099,
+      "benchmark_key": "Feeder steer|USD/cwt|Idaho|third_party_auction_weighted_average|1000|1099",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "e1992ca3b2d0a39c55",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 1340.0,
+      "price": 140.0,
+      "price_low": 140.0,
+      "price_high": 140.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 1300-1399 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 1300,
+      "benchmark_weight_high": 1399,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|1300|1399",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "e3d56d601f710c7775",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 360.0,
+      "price": 263.89,
+      "price_low": 263.89,
+      "price_high": 263.89,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 300-399 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 300,
+      "benchmark_weight_high": 399,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|300|399",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "ea5b225950737d9de1",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "Not specified",
+      "weight": 910.0,
+      "price": 197.0,
+      "price_low": 197.0,
+      "price_high": 197.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 900-999 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 900,
+      "benchmark_weight_high": 999,
+      "benchmark_key": "Feeder steer|USD/cwt|Idaho|third_party_auction_weighted_average|900|999",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "ed6bc76919c579b7fe",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "Not specified",
+      "weight": 1910.0,
+      "price": 119.0,
+      "price_low": 119.0,
+      "price_high": 119.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 1900-1999 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 1900,
+      "benchmark_weight_high": 1999,
+      "benchmark_key": "Feeder steer|USD/cwt|Idaho|third_party_auction_weighted_average|1900|1999",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "f176436dfc774de1fa",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "Not specified",
+      "weight": 695.0,
+      "price": 250.0,
+      "price_low": 250.0,
+      "price_high": 250.0,
+      "head": 1,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 600-699 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 600,
+      "benchmark_weight_high": 699,
+      "benchmark_key": "Feeder steer|USD/cwt|Idaho|third_party_auction_weighted_average|600|699",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "fa775e3e71039a6bfe",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 943.3,
+      "price": 200.83,
+      "price_low": 200.83,
+      "price_high": 200.83,
+      "head": 6,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 900-999 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 900,
+      "benchmark_weight_high": 999,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|900|999",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "fcfe2534784d20edc2",
+      "date": "2026-12-16",
+      "market": "Twin Falls Livestock Commission",
+      "market_id": "0b14cb77541b61d593",
+      "region": "Idaho",
+      "state": "Idaho",
+      "county": "Twin Falls",
+      "geography_method": "verified_market_registry",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "Not specified",
+      "weight": 1059.8,
+      "price": 244.63,
+      "price_low": 244.63,
+      "price_high": 244.63,
+      "head": 27,
+      "sale": "Live auction",
+      "source": "Cattle Channel (sale report)",
+      "source_url": "https://cattlechannel.com/market-report/idaho/twin-falls-livestock-commission/2026-12-16",
+      "price_unit": "USD/cwt",
+      "record_type": "third_party_auction_weighted_average",
+      "notes": "Cattle Channel reported weighted average; 1000-1099 lb class",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Twin Falls Livestock Commission, Twin Falls County, Idaho",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "reported_weighted_average",
+      "benchmark_weight_low": 1000,
+      "benchmark_weight_high": 1099,
+      "benchmark_key": "Feeder heifer|USD/cwt|Idaho|third_party_auction_weighted_average|1000|1099",
+      "market_timezone": "America/Boise",
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
       "id": "022183d79cb22baa06",
       "date": "2026-12-16",
       "market": "Visalia Livestock Market",
@@ -754649,6 +755174,76 @@
       "market_timezone": null,
       "qa_status": "passed",
       "qa_warnings": []
+    },
+    {
+      "id": "6dac672c313523aa0d",
+      "date": "2026-12-31",
+      "market": "Northwest Direct Cattle Report (USDA)",
+      "market_id": "3f6a0b15b517606722",
+      "region": "Northwest Region (WA/OR/ID/UT)",
+      "state": null,
+      "county": null,
+      "geography_method": "regional_report_unassigned",
+      "category": "Feeder steer",
+      "sex": "Steer",
+      "breed": "USDA grade; breed not specified",
+      "weight": 500.0,
+      "price": 370.0,
+      "price_low": 370.0,
+      "price_high": 370.0,
+      "head": 200,
+      "sale": "Auction",
+      "source": "USDA AMS Market News",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
+      "price_unit": "USD/cwt",
+      "record_type": "usda_direct_trade",
+      "notes": "USDA report 3059; table STEERS - MEDIUM AND LARGE 2 (PER CWT); avg price/cwt",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Northwest Direct Cattle Report (USDA) \u2014 Northwest Region (WA/OR/ID/UT) (state/county not assigned)",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "direct_trade",
+      "benchmark_weight_low": 500,
+      "benchmark_weight_high": 599,
+      "benchmark_key": "Feeder steer|USD/cwt|REGIONAL:Northwest Region (WA/OR/ID/UT)|usda_direct_trade|500|599",
+      "market_timezone": null,
+      "qa_status": "passed",
+      "qa_warnings": []
+    },
+    {
+      "id": "98eae251e4c016bd65",
+      "date": "2026-12-31",
+      "market": "Northwest Direct Cattle Report (USDA)",
+      "market_id": "3f6a0b15b517606722",
+      "region": "Northwest Region (WA/OR/ID/UT)",
+      "state": null,
+      "county": null,
+      "geography_method": "regional_report_unassigned",
+      "category": "Feeder heifer",
+      "sex": "Heifer",
+      "breed": "USDA grade; breed not specified",
+      "weight": 500.0,
+      "price": 340.0,
+      "price_low": 340.0,
+      "price_high": 340.0,
+      "head": 200,
+      "sale": "Auction",
+      "source": "USDA AMS Market News",
+      "source_url": "https://www.ams.usda.gov/mnreports/ams_3059.pdf",
+      "price_unit": "USD/cwt",
+      "record_type": "usda_direct_trade",
+      "notes": "USDA report 3059; table HEIFERS - MEDIUM AND LARGE 2 (PER CWT); avg price/cwt",
+      "corriente_origin": "not_applicable",
+      "sale_regionality": "Northwest Direct Cattle Report (USDA) \u2014 Northwest Region (WA/OR/ID/UT) (state/county not assigned)",
+      "animal_origin": null,
+      "weight_basis": "reported_average",
+      "price_basis": "direct_trade",
+      "benchmark_weight_low": 500,
+      "benchmark_weight_high": 599,
+      "benchmark_key": "Feeder heifer|USD/cwt|REGIONAL:Northwest Region (WA/OR/ID/UT)|usda_direct_trade|500|599",
+      "market_timezone": null,
+      "qa_status": "passed",
+      "qa_warnings": []
     }
   ],
   "cow_records": [
@@ -781714,7 +782309,7 @@
   ],
   "benchmarks": {
     "schema_version": 2,
-    "as_of": "2026-12-29",
+    "as_of": "2027-01-01",
     "methodology": "Benchmarks are grouped by state/Western, category, exact price unit, source series, Corriente origin, reporting period, and weight cohort. Auction weighted-average types may be combined only in the explicit auction_weighted_average series. Video, direct trade, ranges, and state summaries remain separate. Head weighting is used only when every observation has a positive head count; otherwise all observations contribute equally.",
     "groups": [
       {
@@ -782115,11 +782710,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 474.44444444444446,
+        "average": 474.07216494845363,
         "low": 425.0,
         "high": 535.0,
-        "observation_count": 13,
-        "head_count": 99.0,
+        "observation_count": 12,
+        "head_count": 97.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782139,11 +782734,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 427.7416666666667,
-        "low": 390.0,
+        "average": 428.29464285714283,
+        "low": 402.5,
         "high": 462.5,
-        "observation_count": 23,
-        "head_count": 300.0,
+        "observation_count": 21,
+        "head_count": 280.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782163,11 +782758,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 371.9590517241379,
+        "average": 372.697247706422,
         "low": 328.0,
         "high": 405.0,
-        "observation_count": 21,
-        "head_count": 232.0,
+        "observation_count": 18,
+        "head_count": 218.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782187,11 +782782,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 321.5,
+        "average": 321.44615384615383,
         "low": 272.5,
         "high": 341.0,
-        "observation_count": 16,
-        "head_count": 132.0,
+        "observation_count": 15,
+        "head_count": 130.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782211,11 +782806,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 286.89285714285717,
+        "average": 287.0,
         "low": 267.0,
         "high": 315.0,
-        "observation_count": 9,
-        "head_count": 56.0,
+        "observation_count": 8,
+        "head_count": 53.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782259,11 +782854,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 384.86373873873873,
+        "average": 384.67827626918535,
         "low": 250.0,
         "high": 535.0,
-        "observation_count": 87,
-        "head_count": 888.0,
+        "observation_count": 79,
+        "head_count": 847.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782739,11 +783334,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 474.44444444444446,
+        "average": 474.07216494845363,
         "low": 425.0,
         "high": 535.0,
-        "observation_count": 13,
-        "head_count": 99.0,
+        "observation_count": 12,
+        "head_count": 97.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782763,11 +783358,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 427.7416666666667,
-        "low": 390.0,
+        "average": 428.29464285714283,
+        "low": 402.5,
         "high": 462.5,
-        "observation_count": 23,
-        "head_count": 300.0,
+        "observation_count": 21,
+        "head_count": 280.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782787,11 +783382,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 371.9590517241379,
+        "average": 372.697247706422,
         "low": 328.0,
         "high": 405.0,
-        "observation_count": 21,
-        "head_count": 232.0,
+        "observation_count": 18,
+        "head_count": 218.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782811,11 +783406,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 321.5,
+        "average": 321.44615384615383,
         "low": 272.5,
         "high": 341.0,
-        "observation_count": 16,
-        "head_count": 132.0,
+        "observation_count": 15,
+        "head_count": 130.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782835,11 +783430,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 286.89285714285717,
+        "average": 287.0,
         "low": 267.0,
         "high": 315.0,
-        "observation_count": 9,
-        "head_count": 56.0,
+        "observation_count": 8,
+        "head_count": 53.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -782883,11 +783478,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 384.86373873873873,
+        "average": 384.67827626918535,
         "low": 250.0,
         "high": 535.0,
-        "observation_count": 87,
-        "head_count": 888.0,
+        "observation_count": 79,
+        "head_count": 847.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -783387,11 +783982,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 521.5654205607476,
-        "low": 487.5,
+        "average": 525.9574468085107,
+        "low": 492.5,
         "high": 590.0,
-        "observation_count": 13,
-        "head_count": 107.0,
+        "observation_count": 11,
+        "head_count": 94.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -783411,11 +784006,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 461.6042944785276,
-        "low": 412.5,
+        "average": 463.95166666666665,
+        "low": 421.0,
         "high": 532.5,
-        "observation_count": 25,
-        "head_count": 326.0,
+        "observation_count": 22,
+        "head_count": 300.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -783459,11 +784054,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 365.36752136752136,
+        "average": 365.22289156626505,
         "low": 340.0,
         "high": 400.0,
-        "observation_count": 20,
-        "head_count": 351.0,
+        "observation_count": 17,
+        "head_count": 332.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -783483,11 +784078,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 324.46242774566474,
+        "average": 323.4074074074074,
         "low": 310.0,
         "high": 343.0,
-        "observation_count": 11,
-        "head_count": 173.0,
+        "observation_count": 10,
+        "head_count": 162.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -783507,11 +784102,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 413.71310912834593,
+        "average": 413.8220461095101,
         "low": 310.0,
         "high": 620.0,
-        "observation_count": 89,
-        "head_count": 1457.0,
+        "observation_count": 80,
+        "head_count": 1388.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -784035,11 +784630,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 521.5654205607476,
-        "low": 487.5,
+        "average": 525.9574468085107,
+        "low": 492.5,
         "high": 590.0,
-        "observation_count": 13,
-        "head_count": 107.0,
+        "observation_count": 11,
+        "head_count": 94.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -784059,11 +784654,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 461.6042944785276,
-        "low": 412.5,
+        "average": 463.95166666666665,
+        "low": 421.0,
         "high": 532.5,
-        "observation_count": 25,
-        "head_count": 326.0,
+        "observation_count": 22,
+        "head_count": 300.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -784107,11 +784702,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 365.36752136752136,
+        "average": 365.22289156626505,
         "low": 340.0,
         "high": 400.0,
-        "observation_count": 20,
-        "head_count": 351.0,
+        "observation_count": 17,
+        "head_count": 332.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -784131,11 +784726,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 324.46242774566474,
+        "average": 323.4074074074074,
         "low": 310.0,
         "high": 343.0,
-        "observation_count": 11,
-        "head_count": 173.0,
+        "observation_count": 10,
+        "head_count": 162.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -784155,11 +784750,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 413.71310912834593,
+        "average": 413.8220461095101,
         "low": 310.0,
         "high": 620.0,
-        "observation_count": 89,
-        "head_count": 1457.0,
+        "observation_count": 80,
+        "head_count": 1388.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -784875,11 +785470,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 317.5,
+        "average": 316.25,
         "low": 312.5,
         "high": 320.0,
-        "observation_count": 3,
-        "head_count": 285.0,
+        "observation_count": 2,
+        "head_count": 190.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -784899,11 +785494,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 317.5,
+        "average": 316.25,
         "low": 312.5,
         "high": 320.0,
-        "observation_count": 3,
-        "head_count": 285.0,
+        "observation_count": 2,
+        "head_count": 190.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -785883,11 +786478,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 504.37923353878074,
+        "average": 506.07448688324047,
         "low": 425.0,
         "high": 599.0,
-        "observation_count": 118,
-        "head_count": 16387.0,
+        "observation_count": 106,
+        "head_count": 14714.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -785907,11 +786502,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 422.25749840459474,
+        "average": 422.2373876986869,
         "low": 355.0,
         "high": 486.0,
-        "observation_count": 14,
-        "head_count": 1567.0,
+        "observation_count": 13,
+        "head_count": 1447.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -785931,11 +786526,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 353.3791208791209,
+        "average": 359.93682310469313,
         "low": 332.5,
         "high": 402.5,
-        "observation_count": 4,
-        "head_count": 364.0,
+        "observation_count": 3,
+        "head_count": 277.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -786003,11 +786598,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 488.9015760524646,
+        "average": 490.1128141883956,
         "low": 310.0,
         "high": 599.0,
-        "observation_count": 144,
-        "head_count": 18908.0,
+        "observation_count": 130,
+        "head_count": 17028.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -790323,11 +790918,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 225.569,
+        "average": 231.48448275862071,
         "low": 164.5,
         "high": 261.0,
-        "observation_count": 8,
-        "head_count": 60.0,
+        "observation_count": 9,
+        "head_count": 87.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790349,11 +790944,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 191.42617647058822,
+        "average": 190.33756756756756,
         "low": 148.0,
         "high": 222.57,
-        "observation_count": 7,
-        "head_count": 34.0,
+        "observation_count": 8,
+        "head_count": 37.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790401,11 +790996,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 156.28857142857143,
+        "average": 155.20266666666666,
         "low": 140.0,
         "high": 179.0,
-        "observation_count": 4,
-        "head_count": 14.0,
+        "observation_count": 5,
+        "head_count": 15.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -790525,11 +791120,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 478.6639714285715,
-        "low": 363.64,
+        "average": 478.05207977207976,
+        "low": 263.89,
         "high": 542.5,
-        "observation_count": 28,
-        "head_count": 350.0,
+        "observation_count": 29,
+        "head_count": 351.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790579,11 +791174,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 370.5569949066214,
+        "average": 370.49672881355934,
         "low": 265.19,
         "high": 407.0,
-        "observation_count": 25,
-        "head_count": 589.0,
+        "observation_count": 26,
+        "head_count": 590.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790606,11 +791201,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 311.277568627451,
-        "low": 238.7,
+        "average": 310.745234375,
+        "low": 175.0,
         "high": 353.0,
-        "observation_count": 18,
-        "head_count": 255.0,
+        "observation_count": 19,
+        "head_count": 256.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790632,11 +791227,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 271.41055555555556,
+        "average": 271.5598901098901,
         "low": 210.0,
         "high": 295.4,
-        "observation_count": 8,
-        "head_count": 90.0,
+        "observation_count": 9,
+        "head_count": 91.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790659,11 +791254,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 232.1520512820513,
+        "average": 232.80495798319328,
         "low": 196.67,
         "high": 288.17,
-        "observation_count": 9,
-        "head_count": 117.0,
+        "observation_count": 10,
+        "head_count": 119.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790686,11 +791281,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 205.55042253521125,
+        "average": 205.35905405405404,
         "low": 164.75,
         "high": 265.0,
-        "observation_count": 9,
-        "head_count": 142.0,
+        "observation_count": 10,
+        "head_count": 148.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790713,11 +791308,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 364.2106252489048,
+        "average": 362.02731401722787,
         "low": 130.0,
         "high": 542.5,
-        "observation_count": 160,
-        "head_count": 2511.0,
+        "observation_count": 169,
+        "head_count": 2554.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790739,11 +791334,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 225.76103448275862,
+        "average": 231.75470588235297,
         "low": 164.5,
         "high": 261.0,
-        "observation_count": 7,
-        "head_count": 58.0,
+        "observation_count": 8,
+        "head_count": 85.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790765,11 +791360,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 189.24161290322579,
+        "average": 188.24970588235294,
         "low": 148.0,
         "high": 222.57,
-        "observation_count": 6,
-        "head_count": 31.0,
+        "observation_count": 7,
+        "head_count": 34.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -790817,13 +791412,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 154.54153846153847,
+        "average": 153.50285714285715,
         "low": 140.0,
         "high": 157.63,
-        "observation_count": 3,
-        "head_count": 13.0,
+        "observation_count": 4,
+        "head_count": 14.0,
         "markets": [
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -790939,14 +791535,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 462.0911462450593,
-        "low": 363.64,
+        "average": 461.3108267716535,
+        "low": 263.89,
         "high": 542.5,
-        "observation_count": 27,
-        "head_count": 253.0,
+        "observation_count": 28,
+        "head_count": 254.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -790991,14 +791588,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 370.2349644128114,
+        "average": 370.1723801065719,
         "low": 265.19,
         "high": 407.0,
-        "observation_count": 24,
-        "head_count": 562.0,
+        "observation_count": 25,
+        "head_count": 563.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -791017,14 +791615,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 312.04196581196584,
-        "low": 238.7,
+        "average": 311.45880851063833,
+        "low": 175.0,
         "high": 353.0,
-        "observation_count": 17,
-        "head_count": 234.0,
+        "observation_count": 18,
+        "head_count": 235.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -791042,11 +791641,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 271.6389873417721,
+        "average": 271.806,
         "low": 210.0,
         "high": 295.4,
-        "observation_count": 7,
-        "head_count": 79.0,
+        "observation_count": 8,
+        "head_count": 80.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791069,11 +791668,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 229.36151515151516,
+        "average": 230.1860396039604,
         "low": 196.67,
         "high": 288.17,
-        "observation_count": 8,
-        "head_count": 99.0,
+        "observation_count": 9,
+        "head_count": 101.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791096,11 +791695,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 199.01773109243697,
+        "average": 199.10472000000001,
         "low": 164.75,
         "high": 265.0,
-        "observation_count": 8,
-        "head_count": 119.0,
+        "observation_count": 9,
+        "head_count": 125.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791123,11 +791722,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 359.47472954850247,
+        "average": 357.11835526315787,
         "low": 130.0,
         "high": 542.5,
-        "observation_count": 148,
-        "head_count": 2237.0,
+        "observation_count": 157,
+        "head_count": 2280.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791149,11 +791748,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 225.569,
+        "average": 231.48448275862071,
         "low": 164.5,
         "high": 261.0,
-        "observation_count": 8,
-        "head_count": 60.0,
+        "observation_count": 9,
+        "head_count": 87.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791175,11 +791774,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 191.42617647058822,
+        "average": 190.33756756756756,
         "low": 148.0,
         "high": 222.57,
-        "observation_count": 7,
-        "head_count": 34.0,
+        "observation_count": 8,
+        "head_count": 37.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791227,11 +791826,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 156.28857142857143,
+        "average": 155.20266666666666,
         "low": 140.0,
         "high": 179.0,
-        "observation_count": 4,
-        "head_count": 14.0,
+        "observation_count": 5,
+        "head_count": 15.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -791351,11 +791950,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 478.6639714285715,
-        "low": 363.64,
+        "average": 478.05207977207976,
+        "low": 263.89,
         "high": 542.5,
-        "observation_count": 28,
-        "head_count": 350.0,
+        "observation_count": 29,
+        "head_count": 351.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791405,11 +792004,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 370.5569949066214,
+        "average": 370.49672881355934,
         "low": 265.19,
         "high": 407.0,
-        "observation_count": 25,
-        "head_count": 589.0,
+        "observation_count": 26,
+        "head_count": 590.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791432,11 +792031,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 311.277568627451,
-        "low": 238.7,
+        "average": 310.745234375,
+        "low": 175.0,
         "high": 353.0,
-        "observation_count": 18,
-        "head_count": 255.0,
+        "observation_count": 19,
+        "head_count": 256.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791458,11 +792057,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 271.41055555555556,
+        "average": 271.5598901098901,
         "low": 210.0,
         "high": 295.4,
-        "observation_count": 8,
-        "head_count": 90.0,
+        "observation_count": 9,
+        "head_count": 91.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791485,11 +792084,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 232.1520512820513,
+        "average": 232.80495798319328,
         "low": 196.67,
         "high": 288.17,
-        "observation_count": 9,
-        "head_count": 117.0,
+        "observation_count": 10,
+        "head_count": 119.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791512,11 +792111,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 205.55042253521125,
+        "average": 205.35905405405404,
         "low": 164.75,
         "high": 265.0,
-        "observation_count": 9,
-        "head_count": 142.0,
+        "observation_count": 10,
+        "head_count": 148.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791539,11 +792138,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 364.2106252489048,
+        "average": 362.02731401722787,
         "low": 130.0,
         "high": 542.5,
-        "observation_count": 160,
-        "head_count": 2511.0,
+        "observation_count": 169,
+        "head_count": 2554.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791565,11 +792164,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 225.569,
+        "average": 231.48448275862071,
         "low": 164.5,
         "high": 261.0,
-        "observation_count": 8,
-        "head_count": 60.0,
+        "observation_count": 9,
+        "head_count": 87.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791591,11 +792190,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 191.42617647058822,
+        "average": 190.33756756756756,
         "low": 148.0,
         "high": 222.57,
-        "observation_count": 7,
-        "head_count": 34.0,
+        "observation_count": 8,
+        "head_count": 37.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791643,11 +792242,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 156.28857142857143,
+        "average": 155.20266666666666,
         "low": 140.0,
         "high": 179.0,
-        "observation_count": 4,
-        "head_count": 14.0,
+        "observation_count": 5,
+        "head_count": 15.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -791742,11 +792341,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 475.21210526315787,
-        "low": 363.64,
+        "average": 474.36,
+        "low": 263.89,
         "high": 521.89,
-        "observation_count": 7,
-        "head_count": 247.0,
+        "observation_count": 8,
+        "head_count": 248.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791794,11 +792393,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 368.0319035532995,
+        "average": 367.94827848101266,
         "low": 265.19,
         "high": 378.78,
-        "observation_count": 7,
-        "head_count": 394.0,
+        "observation_count": 8,
+        "head_count": 395.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791820,11 +792419,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 302.015530726257,
-        "low": 238.7,
+        "average": 301.3098888888889,
+        "low": 175.0,
         "high": 316.25,
-        "observation_count": 7,
-        "head_count": 179.0,
+        "observation_count": 8,
+        "head_count": 180.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791846,11 +792445,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 271.41055555555556,
+        "average": 271.5598901098901,
         "low": 210.0,
         "high": 295.4,
-        "observation_count": 8,
-        "head_count": 90.0,
+        "observation_count": 9,
+        "head_count": 91.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791872,11 +792471,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 230.28132743362832,
+        "average": 230.98947826086956,
         "low": 196.67,
         "high": 288.17,
-        "observation_count": 8,
-        "head_count": 113.0,
+        "observation_count": 9,
+        "head_count": 115.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791898,11 +792497,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 204.70114285714286,
+        "average": 204.54205479452054,
         "low": 164.75,
         "high": 261.5,
-        "observation_count": 8,
-        "head_count": 140.0,
+        "observation_count": 9,
+        "head_count": 146.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791924,11 +792523,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 348.15590741714885,
+        "average": 345.64262345679015,
         "low": 130.0,
         "high": 521.89,
-        "observation_count": 81,
-        "head_count": 1901.0,
+        "observation_count": 90,
+        "head_count": 1944.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791950,11 +792549,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 225.76103448275862,
+        "average": 231.75470588235297,
         "low": 164.5,
         "high": 261.0,
-        "observation_count": 7,
-        "head_count": 58.0,
+        "observation_count": 8,
+        "head_count": 85.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -791976,11 +792575,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 189.24161290322579,
+        "average": 188.24970588235294,
         "low": 148.0,
         "high": 222.57,
-        "observation_count": 6,
-        "head_count": 31.0,
+        "observation_count": 7,
+        "head_count": 34.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792028,13 +792627,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 154.54153846153847,
+        "average": 153.50285714285715,
         "low": 140.0,
         "high": 157.63,
-        "observation_count": 3,
-        "head_count": 13.0,
+        "observation_count": 4,
+        "head_count": 14.0,
         "markets": [
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -792125,14 +792725,15 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 445.02706666666666,
-        "low": 363.64,
+        "average": 443.8274834437086,
+        "low": 263.89,
         "high": 473.63,
-        "observation_count": 6,
-        "head_count": 150.0,
+        "observation_count": 7,
+        "head_count": 151.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -792175,14 +792776,15 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 367.3529972752043,
+        "average": 367.2650815217391,
         "low": 265.19,
         "high": 378.78,
-        "observation_count": 6,
-        "head_count": 367.0,
+        "observation_count": 7,
+        "head_count": 368.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -792200,14 +792802,15 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 301.91658227848103,
-        "low": 238.7,
+        "average": 301.1183647798742,
+        "low": 175.0,
         "high": 316.25,
-        "observation_count": 6,
-        "head_count": 158.0,
+        "observation_count": 7,
+        "head_count": 159.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -792225,11 +792828,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 271.6389873417721,
+        "average": 271.806,
         "low": 210.0,
         "high": 295.4,
-        "observation_count": 7,
-        "head_count": 79.0,
+        "observation_count": 8,
+        "head_count": 80.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792251,11 +792854,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 227.01884210526316,
+        "average": 227.92567010309278,
         "low": 196.67,
         "high": 288.17,
-        "observation_count": 7,
-        "head_count": 95.0,
+        "observation_count": 8,
+        "head_count": 97.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792277,11 +792880,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 197.88982905982905,
+        "average": 198.03325203252032,
         "low": 164.75,
         "high": 261.5,
-        "observation_count": 7,
-        "head_count": 117.0,
+        "observation_count": 8,
+        "head_count": 123.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792303,11 +792906,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 338.94066994468346,
+        "average": 336.25230538922153,
         "low": 130.0,
         "high": 473.63,
-        "observation_count": 69,
-        "head_count": 1627.0,
+        "observation_count": 78,
+        "head_count": 1670.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792329,11 +792932,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 225.569,
+        "average": 231.48448275862071,
         "low": 164.5,
         "high": 261.0,
-        "observation_count": 8,
-        "head_count": 60.0,
+        "observation_count": 9,
+        "head_count": 87.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792355,11 +792958,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 191.42617647058822,
+        "average": 190.33756756756756,
         "low": 148.0,
         "high": 222.57,
-        "observation_count": 7,
-        "head_count": 34.0,
+        "observation_count": 8,
+        "head_count": 37.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792407,11 +793010,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 156.28857142857143,
+        "average": 155.20266666666666,
         "low": 140.0,
         "high": 179.0,
-        "observation_count": 4,
-        "head_count": 14.0,
+        "observation_count": 5,
+        "head_count": 15.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -792506,11 +793109,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 475.21210526315787,
-        "low": 363.64,
+        "average": 474.36,
+        "low": 263.89,
         "high": 521.89,
-        "observation_count": 7,
-        "head_count": 247.0,
+        "observation_count": 8,
+        "head_count": 248.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792558,11 +793161,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 368.0319035532995,
+        "average": 367.94827848101266,
         "low": 265.19,
         "high": 378.78,
-        "observation_count": 7,
-        "head_count": 394.0,
+        "observation_count": 8,
+        "head_count": 395.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792584,11 +793187,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 302.015530726257,
-        "low": 238.7,
+        "average": 301.3098888888889,
+        "low": 175.0,
         "high": 316.25,
-        "observation_count": 7,
-        "head_count": 179.0,
+        "observation_count": 8,
+        "head_count": 180.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792610,11 +793213,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 271.41055555555556,
+        "average": 271.5598901098901,
         "low": 210.0,
         "high": 295.4,
-        "observation_count": 8,
-        "head_count": 90.0,
+        "observation_count": 9,
+        "head_count": 91.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792636,11 +793239,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 230.28132743362832,
+        "average": 230.98947826086956,
         "low": 196.67,
         "high": 288.17,
-        "observation_count": 8,
-        "head_count": 113.0,
+        "observation_count": 9,
+        "head_count": 115.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792662,11 +793265,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 204.70114285714286,
+        "average": 204.54205479452054,
         "low": 164.75,
         "high": 261.5,
-        "observation_count": 8,
-        "head_count": 140.0,
+        "observation_count": 9,
+        "head_count": 146.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -792688,11 +793291,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 348.15590741714885,
+        "average": 345.64262345679015,
         "low": 130.0,
         "high": 521.89,
-        "observation_count": 81,
-        "head_count": 1901.0,
+        "observation_count": 90,
+        "head_count": 1944.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -793290,11 +793893,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.7277272727273,
+        "average": 255.91347826086957,
         "low": 117.0,
         "high": 275.89,
-        "observation_count": 4,
-        "head_count": 22.0,
+        "observation_count": 5,
+        "head_count": 23.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -793458,6 +794061,30 @@
         "record_type": "auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "365",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Idaho",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "365",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -793492,11 +794119,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 439.98503346720213,
-        "low": 308.73,
+        "average": 439.7628743315508,
+        "low": 273.81,
         "high": 520.0,
-        "observation_count": 28,
-        "head_count": 747.0,
+        "observation_count": 29,
+        "head_count": 748.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -793546,11 +794173,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 345.84059766763846,
-        "low": 276.69,
+        "average": 345.70109170305676,
+        "low": 250.0,
         "high": 376.5,
-        "observation_count": 24,
-        "head_count": 686.0,
+        "observation_count": 25,
+        "head_count": 687.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -793600,11 +794227,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 294.65576923076924,
-        "low": 250.25,
+        "average": 294.02721518987346,
+        "low": 245.0,
         "high": 313.53,
-        "observation_count": 6,
-        "head_count": 78.0,
+        "observation_count": 7,
+        "head_count": 79.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -793627,11 +794254,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 289.328,
+        "average": 288.0276056338028,
         "low": 115.5,
         "high": 308.0,
-        "observation_count": 7,
-        "head_count": 70.0,
+        "observation_count": 8,
+        "head_count": 71.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -793654,11 +794281,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 396.55159895150723,
+        "average": 396.1773348593852,
         "low": 115.5,
         "high": 602.5,
-        "observation_count": 158,
-        "head_count": 3052.0,
+        "observation_count": 164,
+        "head_count": 3058.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -793680,13 +794307,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 261.16749999999996,
+        "average": 252.61615384615382,
         "low": 117.0,
         "high": 275.89,
-        "observation_count": 3,
-        "head_count": 12.0,
+        "observation_count": 4,
+        "head_count": 13.0,
         "markets": [
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -793832,6 +794460,30 @@
         "head_count": 1.0,
         "markets": [
           "Producers Livestock Jerome, ID"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Idaho",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "90",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -793876,14 +794528,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 439.8324116743471,
-        "low": 308.73,
+        "average": 439.5777760736196,
+        "low": 273.81,
         "high": 520.0,
-        "observation_count": 27,
-        "head_count": 651.0,
+        "observation_count": 28,
+        "head_count": 652.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -793928,14 +794581,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 346.4190809968847,
-        "low": 276.69,
+        "average": 346.2691290824261,
+        "low": 250.0,
         "high": 376.5,
-        "observation_count": 23,
-        "head_count": 642.0,
+        "observation_count": 24,
+        "head_count": 643.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -793980,14 +794634,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 286.7835135135135,
-        "low": 250.25,
+        "average": 285.68394736842106,
+        "low": 245.0,
         "high": 313.53,
-        "observation_count": 5,
-        "head_count": 37.0,
+        "observation_count": 6,
+        "head_count": 38.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -794006,14 +794661,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 275.7692307692308,
+        "average": 272.85185185185185,
         "low": 115.5,
         "high": 308.0,
-        "observation_count": 6,
-        "head_count": 26.0,
+        "observation_count": 7,
+        "head_count": 27.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -794032,14 +794688,15 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 395.18518463259977,
+        "average": 394.76229624116115,
         "low": 115.5,
         "high": 602.5,
-        "observation_count": 146,
-        "head_count": 2681.0,
+        "observation_count": 152,
+        "head_count": 2687.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -794057,11 +794714,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.7277272727273,
+        "average": 255.91347826086957,
         "low": 117.0,
         "high": 275.89,
-        "observation_count": 4,
-        "head_count": 22.0,
+        "observation_count": 5,
+        "head_count": 23.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -794225,6 +794882,30 @@
         "record_type": "auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "all",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Idaho",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "all",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -794259,11 +794940,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 439.98503346720213,
-        "low": 308.73,
+        "average": 439.7628743315508,
+        "low": 273.81,
         "high": 520.0,
-        "observation_count": 28,
-        "head_count": 747.0,
+        "observation_count": 29,
+        "head_count": 748.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794313,11 +794994,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 345.84059766763846,
-        "low": 276.69,
+        "average": 345.70109170305676,
+        "low": 250.0,
         "high": 376.5,
-        "observation_count": 24,
-        "head_count": 686.0,
+        "observation_count": 25,
+        "head_count": 687.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794367,11 +795048,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 294.65576923076924,
-        "low": 250.25,
+        "average": 294.02721518987346,
+        "low": 245.0,
         "high": 313.53,
-        "observation_count": 6,
-        "head_count": 78.0,
+        "observation_count": 7,
+        "head_count": 79.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794394,11 +795075,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 289.328,
+        "average": 288.0276056338028,
         "low": 115.5,
         "high": 308.0,
-        "observation_count": 7,
-        "head_count": 70.0,
+        "observation_count": 8,
+        "head_count": 71.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794421,11 +795102,11 @@
           "auction_lot_average",
           "third_party_auction_weighted_average"
         ],
-        "average": 396.55159895150723,
+        "average": 396.1773348593852,
         "low": 115.5,
         "high": 602.5,
-        "observation_count": 158,
-        "head_count": 3052.0,
+        "observation_count": 164,
+        "head_count": 3058.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794447,11 +795128,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.7277272727273,
+        "average": 255.91347826086957,
         "low": 117.0,
         "high": 275.89,
-        "observation_count": 4,
-        "head_count": 22.0,
+        "observation_count": 5,
+        "head_count": 23.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -794615,6 +795296,30 @@
         "record_type": "third_party_auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "365",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Idaho",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "third_party_auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "365",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -794647,11 +795352,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 431.22476868327396,
-        "low": 308.73,
+        "average": 430.9451687388987,
+        "low": 273.81,
         "high": 465.66,
-        "observation_count": 7,
-        "head_count": 562.0,
+        "observation_count": 8,
+        "head_count": 563.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794699,11 +795404,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 346.6252906976744,
-        "low": 276.69,
+        "average": 346.43839458413925,
+        "low": 250.0,
         "high": 372.88,
-        "observation_count": 7,
-        "head_count": 516.0,
+        "observation_count": 8,
+        "head_count": 517.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794751,11 +795456,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 295.70633802816906,
-        "low": 250.25,
+        "average": 295.00208333333336,
+        "low": 245.0,
         "high": 313.53,
-        "observation_count": 5,
-        "head_count": 71.0,
+        "observation_count": 6,
+        "head_count": 72.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -794776,11 +795481,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 285.8467796610169,
+        "average": 284.366,
         "low": 115.5,
         "high": 297.34,
-        "observation_count": 6,
-        "head_count": 59.0,
+        "observation_count": 7,
+        "head_count": 60.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -794801,11 +795506,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 390.0142699216951,
+        "average": 389.50656407900783,
         "low": 115.5,
         "high": 570.46,
-        "observation_count": 63,
-        "head_count": 2171.0,
+        "observation_count": 69,
+        "head_count": 2177.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -794827,13 +795532,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 261.16749999999996,
+        "average": 252.61615384615382,
         "low": 117.0,
         "high": 275.89,
-        "observation_count": 3,
-        "head_count": 12.0,
+        "observation_count": 4,
+        "head_count": 13.0,
         "markets": [
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -794990,6 +795696,30 @@
         "record_type": "third_party_auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "90",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Idaho",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "third_party_auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "90",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -795021,14 +795751,15 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 429.2068669527897,
-        "low": 308.73,
+        "average": 428.8741113490364,
+        "low": 273.81,
         "high": 465.66,
-        "observation_count": 6,
-        "head_count": 466.0,
+        "observation_count": 7,
+        "head_count": 467.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -795071,14 +795802,15 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 347.4852754237288,
-        "low": 276.69,
+        "average": 347.27917547568705,
+        "low": 250.0,
         "high": 372.88,
-        "observation_count": 6,
-        "head_count": 472.0,
+        "observation_count": 7,
+        "head_count": 473.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -795121,13 +795853,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 287.433,
-        "low": 250.25,
+        "average": 286.0641935483871,
+        "low": 245.0,
         "high": 313.53,
-        "observation_count": 4,
-        "head_count": 30.0,
+        "observation_count": 5,
+        "head_count": 31.0,
         "markets": [
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -795145,13 +795878,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 252.13333333333333,
+        "average": 248.6875,
         "low": 115.5,
         "high": 292.0,
-        "observation_count": 5,
-        "head_count": 15.0,
+        "observation_count": 6,
+        "head_count": 16.0,
         "markets": [
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -795169,14 +795903,15 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 386.63165555555554,
+        "average": 386.03089147286823,
         "low": 115.5,
         "high": 534.27,
-        "observation_count": 51,
-        "head_count": 1800.0,
+        "observation_count": 57,
+        "head_count": 1806.0,
         "markets": [
           "Burley Livestock Auction",
-          "Producers Livestock Jerome, ID"
+          "Producers Livestock Jerome, ID",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -795194,11 +795929,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.7277272727273,
+        "average": 255.91347826086957,
         "low": 117.0,
         "high": 275.89,
-        "observation_count": 4,
-        "head_count": 22.0,
+        "observation_count": 5,
+        "head_count": 23.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -795362,6 +796097,30 @@
         "record_type": "third_party_auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "all",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Idaho",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "third_party_auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "all",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -795394,11 +796153,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 431.22476868327396,
-        "low": 308.73,
+        "average": 430.9451687388987,
+        "low": 273.81,
         "high": 465.66,
-        "observation_count": 7,
-        "head_count": 562.0,
+        "observation_count": 8,
+        "head_count": 563.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -795446,11 +796205,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 346.6252906976744,
-        "low": 276.69,
+        "average": 346.43839458413925,
+        "low": 250.0,
         "high": 372.88,
-        "observation_count": 7,
-        "head_count": 516.0,
+        "observation_count": 8,
+        "head_count": 517.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -795498,11 +796257,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 295.70633802816906,
-        "low": 250.25,
+        "average": 295.00208333333336,
+        "low": 245.0,
         "high": 313.53,
-        "observation_count": 5,
-        "head_count": 71.0,
+        "observation_count": 6,
+        "head_count": 72.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -795523,11 +796282,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 285.8467796610169,
+        "average": 284.366,
         "low": 115.5,
         "high": 297.34,
-        "observation_count": 6,
-        "head_count": 59.0,
+        "observation_count": 7,
+        "head_count": 60.0,
         "markets": [
           "Producers Livestock Jerome, ID",
           "Twin Falls Livestock Commission"
@@ -795548,11 +796307,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 390.0142699216951,
+        "average": 389.50656407900783,
         "low": 115.5,
         "high": 570.46,
-        "observation_count": 63,
-        "head_count": 2171.0,
+        "observation_count": 69,
+        "head_count": 2177.0,
         "markets": [
           "Burley Livestock Auction",
           "Producers Livestock Jerome, ID",
@@ -813895,11 +814654,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 232.90133333333333,
+        "average": 232.3942857142857,
         "low": 138.25,
         "high": 266.6,
-        "observation_count": 7,
-        "head_count": 15.0,
+        "observation_count": 6,
+        "head_count": 14.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -813972,15 +814731,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 150.0,
+        "average": 149.0,
         "low": 145.0,
         "high": 161.0,
-        "observation_count": 4,
-        "head_count": 6.0,
+        "observation_count": 3,
+        "head_count": 5.0,
         "markets": [
           "Lebanon Auction Yard",
-          "Northwest Livestock Commission",
-          "Producers Livestock Vale, OR"
+          "Northwest Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -814047,11 +814805,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 481.17376923076927,
+        "average": 446.9152941176471,
         "low": 359.7,
-        "high": 503.29,
-        "observation_count": 7,
-        "head_count": 130.0,
+        "high": 497.5,
+        "observation_count": 6,
+        "head_count": 51.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814073,11 +814831,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 420.52515748031493,
+        "average": 391.4788073394496,
         "low": 346.11,
-        "high": 442.36,
-        "observation_count": 7,
-        "head_count": 254.0,
+        "high": 410.56,
+        "observation_count": 6,
+        "head_count": 109.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814099,11 +814857,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 359.634862745098,
+        "average": 360.0329946524064,
         "low": 317.14,
         "high": 375.67,
-        "observation_count": 7,
-        "head_count": 255.0,
+        "observation_count": 6,
+        "head_count": 187.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814125,11 +814883,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 331.37654901960786,
+        "average": 304.98735042735046,
         "low": 239.04,
-        "high": 353.75,
-        "observation_count": 7,
-        "head_count": 255.0,
+        "high": 334.25,
+        "observation_count": 6,
+        "head_count": 117.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814151,11 +814909,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 309.3578861788618,
+        "average": 298.4660273972603,
         "low": 160.0,
-        "high": 325.26,
-        "observation_count": 7,
-        "head_count": 123.0,
+        "high": 323.95,
+        "observation_count": 6,
+        "head_count": 73.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814177,11 +814935,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 299.04868421052635,
+        "average": 296.8254166666667,
         "low": 190.0,
         "high": 307.17,
-        "observation_count": 5,
-        "head_count": 76.0,
+        "observation_count": 4,
+        "head_count": 48.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814203,11 +814961,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 270.8936842105263,
+        "average": 274.9658064516129,
         "low": 205.0,
         "high": 297.58,
-        "observation_count": 6,
-        "head_count": 38.0,
+        "observation_count": 5,
+        "head_count": 31.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814229,11 +814987,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 363.2835248713551,
+        "average": 338.33614791987674,
         "low": 131.0,
-        "high": 503.29,
-        "observation_count": 66,
-        "head_count": 1166.0,
+        "high": 497.5,
+        "observation_count": 57,
+        "head_count": 649.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -814975,11 +815733,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 232.90133333333333,
+        "average": 232.3942857142857,
         "low": 138.25,
         "high": 266.6,
-        "observation_count": 7,
-        "head_count": 15.0,
+        "observation_count": 6,
+        "head_count": 14.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815052,15 +815810,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 150.0,
+        "average": 149.0,
         "low": 145.0,
         "high": 161.0,
-        "observation_count": 4,
-        "head_count": 6.0,
+        "observation_count": 3,
+        "head_count": 5.0,
         "markets": [
           "Lebanon Auction Yard",
-          "Northwest Livestock Commission",
-          "Producers Livestock Vale, OR"
+          "Northwest Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -815127,11 +815884,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 481.17376923076927,
+        "average": 446.9152941176471,
         "low": 359.7,
-        "high": 503.29,
-        "observation_count": 7,
-        "head_count": 130.0,
+        "high": 497.5,
+        "observation_count": 6,
+        "head_count": 51.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815153,11 +815910,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 420.52515748031493,
+        "average": 391.4788073394496,
         "low": 346.11,
-        "high": 442.36,
-        "observation_count": 7,
-        "head_count": 254.0,
+        "high": 410.56,
+        "observation_count": 6,
+        "head_count": 109.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815179,11 +815936,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 359.634862745098,
+        "average": 360.0329946524064,
         "low": 317.14,
         "high": 375.67,
-        "observation_count": 7,
-        "head_count": 255.0,
+        "observation_count": 6,
+        "head_count": 187.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815205,11 +815962,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 331.37654901960786,
+        "average": 304.98735042735046,
         "low": 239.04,
-        "high": 353.75,
-        "observation_count": 7,
-        "head_count": 255.0,
+        "high": 334.25,
+        "observation_count": 6,
+        "head_count": 117.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815231,11 +815988,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 309.3578861788618,
+        "average": 298.4660273972603,
         "low": 160.0,
-        "high": 325.26,
-        "observation_count": 7,
-        "head_count": 123.0,
+        "high": 323.95,
+        "observation_count": 6,
+        "head_count": 73.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815257,11 +816014,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 299.04868421052635,
+        "average": 296.8254166666667,
         "low": 190.0,
         "high": 307.17,
-        "observation_count": 5,
-        "head_count": 76.0,
+        "observation_count": 4,
+        "head_count": 48.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815283,11 +816040,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 270.8936842105263,
+        "average": 274.9658064516129,
         "low": 205.0,
         "high": 297.58,
-        "observation_count": 6,
-        "head_count": 38.0,
+        "observation_count": 5,
+        "head_count": 31.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -815309,11 +816066,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 363.2835248713551,
+        "average": 338.33614791987674,
         "low": 131.0,
-        "high": 503.29,
-        "observation_count": 66,
-        "head_count": 1166.0,
+        "high": 497.5,
+        "observation_count": 57,
+        "head_count": 649.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816054,11 +816811,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.6363636363636,
-        "low": 225.0,
+        "average": 268.55555555555554,
+        "low": 260.0,
         "high": 279.25,
-        "observation_count": 3,
-        "head_count": 11.0,
+        "observation_count": 2,
+        "head_count": 9.0,
         "markets": [
           "Lebanon Auction Yard",
           "Producers Livestock Vale, OR"
@@ -816180,14 +816937,13 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 155.0,
-        "low": 145.0,
+        "average": 165.0,
+        "low": 165.0,
         "high": 165.0,
-        "observation_count": 2,
-        "head_count": 2.0,
+        "observation_count": 1,
+        "head_count": 1.0,
         "markets": [
-          "Lebanon Auction Yard",
-          "Producers Livestock Vale, OR"
+          "Lebanon Auction Yard"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -816205,11 +816961,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 470.4493150684932,
+        "average": 447.435,
         "low": 406.09,
         "high": 540.0,
-        "observation_count": 6,
-        "head_count": 73.0,
+        "observation_count": 5,
+        "head_count": 42.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816231,11 +816987,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 460.5398173515982,
+        "average": 452.60516949152543,
         "low": 350.0,
         "high": 476.87,
-        "observation_count": 7,
-        "head_count": 219.0,
+        "observation_count": 6,
+        "head_count": 118.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816257,11 +817013,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 416.59078864353313,
+        "average": 409.84682692307695,
         "low": 314.17,
-        "high": 429.46,
-        "observation_count": 7,
-        "head_count": 317.0,
+        "high": 425.17,
+        "observation_count": 6,
+        "head_count": 208.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816283,11 +817039,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 363.1997819314642,
+        "average": 363.44477551020407,
         "low": 312.85,
         "high": 375.96,
-        "observation_count": 7,
-        "head_count": 321.0,
+        "observation_count": 6,
+        "head_count": 245.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816309,11 +817065,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 304.4553846153846,
+        "average": 294.9352727272727,
         "low": 207.75,
         "high": 328.73,
-        "observation_count": 7,
-        "head_count": 91.0,
+        "observation_count": 6,
+        "head_count": 55.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816335,11 +817091,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 309.50765624999997,
+        "average": 312.12018518518516,
         "low": 237.5,
         "high": 331.75,
-        "observation_count": 7,
-        "head_count": 64.0,
+        "observation_count": 6,
+        "head_count": 54.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816361,11 +817117,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 272.6442857142857,
+        "average": 266.3665384615384,
         "low": 191.75,
         "high": 296.67,
-        "observation_count": 6,
-        "head_count": 35.0,
+        "observation_count": 5,
+        "head_count": 26.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -816387,11 +817143,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 388.42186470078053,
+        "average": 376.40713367609254,
         "low": 116.0,
         "high": 540.0,
-        "observation_count": 65,
-        "head_count": 1153.0,
+        "observation_count": 56,
+        "head_count": 778.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817131,11 +817887,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.6363636363636,
-        "low": 225.0,
+        "average": 268.55555555555554,
+        "low": 260.0,
         "high": 279.25,
-        "observation_count": 3,
-        "head_count": 11.0,
+        "observation_count": 2,
+        "head_count": 9.0,
         "markets": [
           "Lebanon Auction Yard",
           "Producers Livestock Vale, OR"
@@ -817257,14 +818013,13 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 155.0,
-        "low": 145.0,
+        "average": 165.0,
+        "low": 165.0,
         "high": 165.0,
-        "observation_count": 2,
-        "head_count": 2.0,
+        "observation_count": 1,
+        "head_count": 1.0,
         "markets": [
-          "Lebanon Auction Yard",
-          "Producers Livestock Vale, OR"
+          "Lebanon Auction Yard"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -817282,11 +818037,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 470.4493150684932,
+        "average": 447.435,
         "low": 406.09,
         "high": 540.0,
-        "observation_count": 6,
-        "head_count": 73.0,
+        "observation_count": 5,
+        "head_count": 42.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817308,11 +818063,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 460.5398173515982,
+        "average": 452.60516949152543,
         "low": 350.0,
         "high": 476.87,
-        "observation_count": 7,
-        "head_count": 219.0,
+        "observation_count": 6,
+        "head_count": 118.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817334,11 +818089,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 416.59078864353313,
+        "average": 409.84682692307695,
         "low": 314.17,
-        "high": 429.46,
-        "observation_count": 7,
-        "head_count": 317.0,
+        "high": 425.17,
+        "observation_count": 6,
+        "head_count": 208.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817360,11 +818115,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 363.1997819314642,
+        "average": 363.44477551020407,
         "low": 312.85,
         "high": 375.96,
-        "observation_count": 7,
-        "head_count": 321.0,
+        "observation_count": 6,
+        "head_count": 245.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817386,11 +818141,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 304.4553846153846,
+        "average": 294.9352727272727,
         "low": 207.75,
         "high": 328.73,
-        "observation_count": 7,
-        "head_count": 91.0,
+        "observation_count": 6,
+        "head_count": 55.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817412,11 +818167,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 309.50765624999997,
+        "average": 312.12018518518516,
         "low": 237.5,
         "high": 331.75,
-        "observation_count": 7,
-        "head_count": 64.0,
+        "observation_count": 6,
+        "head_count": 54.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817438,11 +818193,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 272.6442857142857,
+        "average": 266.3665384615384,
         "low": 191.75,
         "high": 296.67,
-        "observation_count": 6,
-        "head_count": 35.0,
+        "observation_count": 5,
+        "head_count": 26.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -817464,11 +818219,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 388.42186470078053,
+        "average": 376.40713367609254,
         "low": 116.0,
         "high": 540.0,
-        "observation_count": 65,
-        "head_count": 1153.0,
+        "observation_count": 56,
+        "head_count": 778.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -821923,6 +822678,30 @@
         "record_type": "usda_direct_trade",
         "corriente_origin": "not_applicable",
         "period_days": "365",
+        "weight_cohort": "500-599",
+        "weight_low": 500,
+        "weight_high": 599,
+        "source_record_types": [
+          "usda_direct_trade"
+        ],
+        "average": 340.0,
+        "low": 340.0,
+        "high": 340.0,
+        "observation_count": 1,
+        "head_count": 200.0,
+        "markets": [
+          "Northwest Direct Cattle Report (USDA)"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Regional / unassigned",
+        "region": "Northwest Region (WA/OR/ID/UT)",
+        "category": "Feeder heifer",
+        "price_unit": "USD/cwt",
+        "record_type": "usda_direct_trade",
+        "corriente_origin": "not_applicable",
+        "period_days": "365",
         "weight_cohort": "700-799",
         "weight_low": 700,
         "weight_high": 799,
@@ -822001,11 +822780,35 @@
         "source_record_types": [
           "usda_direct_trade"
         ],
-        "average": 306.6143497757848,
+        "average": 316.9504643962848,
         "low": 295.0,
-        "high": 315.0,
-        "observation_count": 6,
-        "head_count": 446.0,
+        "high": 340.0,
+        "observation_count": 7,
+        "head_count": 646.0,
+        "markets": [
+          "Northwest Direct Cattle Report (USDA)"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Regional / unassigned",
+        "region": "Northwest Region (WA/OR/ID/UT)",
+        "category": "Feeder heifer",
+        "price_unit": "USD/cwt",
+        "record_type": "usda_direct_trade",
+        "corriente_origin": "not_applicable",
+        "period_days": "90",
+        "weight_cohort": "500-599",
+        "weight_low": 500,
+        "weight_high": 599,
+        "source_record_types": [
+          "usda_direct_trade"
+        ],
+        "average": 340.0,
+        "low": 340.0,
+        "high": 340.0,
+        "observation_count": 1,
+        "head_count": 200.0,
         "markets": [
           "Northwest Direct Cattle Report (USDA)"
         ],
@@ -822097,11 +822900,35 @@
         "source_record_types": [
           "usda_direct_trade"
         ],
-        "average": 306.6143497757848,
+        "average": 316.9504643962848,
         "low": 295.0,
-        "high": 315.0,
-        "observation_count": 6,
-        "head_count": 446.0,
+        "high": 340.0,
+        "observation_count": 7,
+        "head_count": 646.0,
+        "markets": [
+          "Northwest Direct Cattle Report (USDA)"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Regional / unassigned",
+        "region": "Northwest Region (WA/OR/ID/UT)",
+        "category": "Feeder heifer",
+        "price_unit": "USD/cwt",
+        "record_type": "usda_direct_trade",
+        "corriente_origin": "not_applicable",
+        "period_days": "all",
+        "weight_cohort": "500-599",
+        "weight_low": 500,
+        "weight_high": 599,
+        "source_record_types": [
+          "usda_direct_trade"
+        ],
+        "average": 340.0,
+        "low": 340.0,
+        "high": 340.0,
+        "observation_count": 1,
+        "head_count": 200.0,
         "markets": [
           "Northwest Direct Cattle Report (USDA)"
         ],
@@ -822193,11 +823020,35 @@
         "source_record_types": [
           "usda_direct_trade"
         ],
-        "average": 306.6143497757848,
+        "average": 316.9504643962848,
         "low": 295.0,
-        "high": 315.0,
-        "observation_count": 6,
-        "head_count": 446.0,
+        "high": 340.0,
+        "observation_count": 7,
+        "head_count": 646.0,
+        "markets": [
+          "Northwest Direct Cattle Report (USDA)"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Regional / unassigned",
+        "region": "Northwest Region (WA/OR/ID/UT)",
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "usda_direct_trade",
+        "corriente_origin": "not_applicable",
+        "period_days": "365",
+        "weight_cohort": "500-599",
+        "weight_low": 500,
+        "weight_high": 599,
+        "source_record_types": [
+          "usda_direct_trade"
+        ],
+        "average": 370.0,
+        "low": 370.0,
+        "high": 370.0,
+        "observation_count": 1,
+        "head_count": 200.0,
         "markets": [
           "Northwest Direct Cattle Report (USDA)"
         ],
@@ -822289,11 +823140,35 @@
         "source_record_types": [
           "usda_direct_trade"
         ],
-        "average": 324.1925465838509,
+        "average": 337.60614934114204,
         "low": 295.0,
-        "high": 340.0,
-        "observation_count": 8,
-        "head_count": 483.0,
+        "high": 370.0,
+        "observation_count": 9,
+        "head_count": 683.0,
+        "markets": [
+          "Northwest Direct Cattle Report (USDA)"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Regional / unassigned",
+        "region": "Northwest Region (WA/OR/ID/UT)",
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "usda_direct_trade",
+        "corriente_origin": "not_applicable",
+        "period_days": "90",
+        "weight_cohort": "500-599",
+        "weight_low": 500,
+        "weight_high": 599,
+        "source_record_types": [
+          "usda_direct_trade"
+        ],
+        "average": 370.0,
+        "low": 370.0,
+        "high": 370.0,
+        "observation_count": 1,
+        "head_count": 200.0,
         "markets": [
           "Northwest Direct Cattle Report (USDA)"
         ],
@@ -822385,11 +823260,35 @@
         "source_record_types": [
           "usda_direct_trade"
         ],
-        "average": 324.1925465838509,
+        "average": 337.60614934114204,
         "low": 295.0,
-        "high": 340.0,
-        "observation_count": 8,
-        "head_count": 483.0,
+        "high": 370.0,
+        "observation_count": 9,
+        "head_count": 683.0,
+        "markets": [
+          "Northwest Direct Cattle Report (USDA)"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Regional / unassigned",
+        "region": "Northwest Region (WA/OR/ID/UT)",
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "usda_direct_trade",
+        "corriente_origin": "not_applicable",
+        "period_days": "all",
+        "weight_cohort": "500-599",
+        "weight_low": 500,
+        "weight_high": 599,
+        "source_record_types": [
+          "usda_direct_trade"
+        ],
+        "average": 370.0,
+        "low": 370.0,
+        "high": 370.0,
+        "observation_count": 1,
+        "head_count": 200.0,
         "markets": [
           "Northwest Direct Cattle Report (USDA)"
         ],
@@ -822481,11 +823380,11 @@
         "source_record_types": [
           "usda_direct_trade"
         ],
-        "average": 324.1925465838509,
+        "average": 337.60614934114204,
         "low": 295.0,
-        "high": 340.0,
-        "observation_count": 8,
-        "head_count": 483.0,
+        "high": 370.0,
+        "observation_count": 9,
+        "head_count": 683.0,
         "markets": [
           "Northwest Direct Cattle Report (USDA)"
         ],
@@ -844891,11 +845790,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 480.8168316831683,
+        "average": 480.7,
         "low": 380.0,
         "high": 542.5,
-        "observation_count": 34,
-        "head_count": 202.0,
+        "observation_count": 33,
+        "head_count": 200.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -844916,11 +845815,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 434.9100378787879,
+        "average": 435.49704724409446,
         "low": 385.0,
         "high": 482.0,
-        "observation_count": 49,
-        "head_count": 528.0,
+        "observation_count": 47,
+        "head_count": 508.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -844941,11 +845840,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 373.6487119437939,
+        "average": 374.0956416464891,
         "low": 328.0,
         "high": 407.0,
-        "observation_count": 39,
-        "head_count": 427.0,
+        "observation_count": 36,
+        "head_count": 413.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -844966,11 +845865,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 325.7355769230769,
+        "average": 325.74271844660194,
         "low": 272.5,
         "high": 353.0,
-        "observation_count": 27,
-        "head_count": 208.0,
+        "observation_count": 26,
+        "head_count": 206.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -844991,11 +845890,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 286.89285714285717,
+        "average": 287.0,
         "low": 267.0,
         "high": 315.0,
-        "observation_count": 9,
-        "head_count": 56.0,
+        "observation_count": 8,
+        "head_count": 53.0,
         "markets": [
           "Marana Stockyards"
         ],
@@ -845064,11 +845963,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 396.8274365821095,
+        "average": 397.0562800274537,
         "low": 250.0,
         "high": 542.5,
-        "observation_count": 166,
-        "head_count": 1498.0,
+        "observation_count": 158,
+        "head_count": 1457.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -845338,11 +846237,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 227.81198895027626,
+        "average": 229.99509615384616,
         "low": 105.0,
         "high": 270.0,
-        "observation_count": 29,
-        "head_count": 181.0,
+        "observation_count": 30,
+        "head_count": 208.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -845371,11 +846270,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 205.5254054054054,
+        "average": 204.80105263157895,
         "low": 140.0,
         "high": 242.0,
-        "observation_count": 21,
-        "head_count": 111.0,
+        "observation_count": 22,
+        "head_count": 114.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -845434,11 +846333,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 164.3476923076923,
+        "average": 163.44592592592593,
         "low": 140.0,
         "high": 197.5,
-        "observation_count": 9,
-        "head_count": 26.0,
+        "observation_count": 10,
+        "head_count": 27.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -845572,11 +846471,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 452.6652391696751,
+        "average": 452.5800902119982,
         "low": 125.0,
         "high": 1250.0,
-        "observation_count": 294,
-        "head_count": 2216.0,
+        "observation_count": 295,
+        "head_count": 2217.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -845644,11 +846543,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 362.1975985663082,
+        "average": 362.19186551433387,
         "low": 175.0,
         "high": 1350.0,
-        "observation_count": 331,
-        "head_count": 4743.0,
+        "observation_count": 332,
+        "head_count": 4744.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -845681,11 +846580,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 324.91805668016195,
+        "average": 324.8713823163138,
         "low": 110.0,
         "high": 425.0,
-        "observation_count": 274,
-        "head_count": 3211.0,
+        "observation_count": 275,
+        "head_count": 3212.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -845718,11 +846617,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 297.6192123769339,
+        "average": 297.6103443429375,
         "low": 115.0,
         "high": 370.0,
-        "observation_count": 153,
-        "head_count": 1422.0,
+        "observation_count": 154,
+        "head_count": 1423.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -845755,11 +846654,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 271.7056267806268,
+        "average": 271.7036221590909,
         "low": 140.0,
         "high": 336.0,
-        "observation_count": 85,
-        "head_count": 702.0,
+        "observation_count": 86,
+        "head_count": 704.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -845792,11 +846691,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 232.63051470588235,
+        "average": 232.1696376811594,
         "low": 132.5,
         "high": 297.58,
-        "observation_count": 52,
-        "head_count": 408.0,
+        "observation_count": 53,
+        "head_count": 414.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -845828,11 +846727,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 367.36305560221734,
+        "average": 367.04400011171936,
         "low": 100.0,
         "high": 1350.0,
-        "observation_count": 1727,
-        "head_count": 17859.0,
+        "observation_count": 1736,
+        "head_count": 17902.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -845888,11 +846787,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 224.9242405063291,
+        "average": 227.73391304347825,
         "low": 105.0,
         "high": 270.0,
         "observation_count": 26,
-        "head_count": 158.0,
+        "head_count": 184.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -845921,11 +846820,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 201.63731958762887,
+        "average": 200.9282,
         "low": 140.0,
         "high": 228.75,
-        "observation_count": 18,
-        "head_count": 97.0,
+        "observation_count": 19,
+        "head_count": 100.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -845984,7 +846883,7 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 163.7616,
+        "average": 163.1616,
         "low": 140.0,
         "high": 197.5,
         "observation_count": 8,
@@ -845993,8 +846892,8 @@
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -846120,11 +847019,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 438.8422744881018,
+        "average": 435.7307295888824,
         "low": 125.0,
         "high": 1250.0,
-        "observation_count": 242,
-        "head_count": 1807.0,
+        "observation_count": 241,
+        "head_count": 1727.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846134,7 +847033,8 @@
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
           "Producers Livestock Vale, OR",
-          "Roswell Livestock Auction (USDA)"
+          "Roswell Livestock Auction (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -846154,11 +847054,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 405.2817558048526,
+        "average": 403.73576063249726,
         "low": 100.0,
         "high": 1166.36,
-        "observation_count": 308,
-        "head_count": 3833.0,
+        "observation_count": 305,
+        "head_count": 3668.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846190,11 +847090,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 351.7163124843004,
+        "average": 351.56164615384614,
         "low": 175.0,
         "high": 1350.0,
-        "observation_count": 260,
-        "head_count": 3981.0,
+        "observation_count": 257,
+        "head_count": 3900.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846206,7 +847106,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -846226,11 +847127,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 310.66790930979136,
+        "average": 308.0713684657884,
         "low": 110.0,
         "high": 377.0,
-        "observation_count": 211,
-        "head_count": 2492.0,
+        "observation_count": 210,
+        "head_count": 2353.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846242,7 +847143,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -846262,11 +847164,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 287.4496999031946,
+        "average": 285.52756371049946,
         "low": 115.0,
         "high": 342.0,
-        "observation_count": 112,
-        "head_count": 1033.0,
+        "observation_count": 111,
+        "head_count": 981.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846299,11 +847201,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 263.50873417721516,
+        "average": 261.446394686907,
         "low": 140.0,
         "high": 318.0,
         "observation_count": 68,
-        "head_count": 553.0,
+        "head_count": 527.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846336,11 +847238,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 228.13515942028988,
+        "average": 227.1557848837209,
         "low": 132.5,
         "high": 297.58,
         "observation_count": 47,
-        "head_count": 345.0,
+        "head_count": 344.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -846371,11 +847273,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 358.35659790997886,
+        "average": 356.5651210533768,
         "low": 100.0,
         "high": 1350.0,
-        "observation_count": 1396,
-        "head_count": 14641.0,
+        "observation_count": 1388,
+        "head_count": 14126.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846431,11 +847333,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 227.81198895027626,
+        "average": 229.99509615384616,
         "low": 105.0,
         "high": 270.0,
-        "observation_count": 29,
-        "head_count": 181.0,
+        "observation_count": 30,
+        "head_count": 208.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -846464,11 +847366,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 205.5254054054054,
+        "average": 204.80105263157895,
         "low": 140.0,
         "high": 242.0,
-        "observation_count": 21,
-        "head_count": 111.0,
+        "observation_count": 22,
+        "head_count": 114.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -846527,11 +847429,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 164.3476923076923,
+        "average": 163.44592592592593,
         "low": 140.0,
         "high": 197.5,
-        "observation_count": 9,
-        "head_count": 26.0,
+        "observation_count": 10,
+        "head_count": 27.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -846665,11 +847567,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 394.83278169014085,
+        "average": 394.80566576931045,
         "low": 125.0,
         "high": 1250.0,
-        "observation_count": 581,
-        "head_count": 4828.0,
+        "observation_count": 582,
+        "head_count": 4829.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846737,11 +847639,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 327.0299280847843,
+        "average": 327.03093351835497,
         "low": 144.5,
         "high": 1350.0,
-        "observation_count": 614,
-        "head_count": 7926.0,
+        "observation_count": 615,
+        "head_count": 7927.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846774,11 +847676,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 276.64670705031125,
+        "average": 276.62960632570656,
         "low": 110.0,
         "high": 425.0,
-        "observation_count": 552,
-        "head_count": 5943.0,
+        "observation_count": 553,
+        "head_count": 5944.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846811,11 +847713,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 247.12549868766405,
+        "average": 247.13792062971467,
         "low": 115.0,
         "high": 370.0,
-        "observation_count": 348,
-        "head_count": 3048.0,
+        "observation_count": 349,
+        "head_count": 3049.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846848,11 +847750,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 252.99882653061226,
+        "average": 253.03548879837066,
         "low": 118.0,
         "high": 336.0,
-        "observation_count": 126,
-        "head_count": 980.0,
+        "observation_count": 127,
+        "head_count": 982.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846885,11 +847787,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 232.63051470588235,
+        "average": 232.1696376811594,
         "low": 132.5,
         "high": 297.58,
-        "observation_count": 52,
-        "head_count": 408.0,
+        "observation_count": 53,
+        "head_count": 414.0,
         "markets": [
           "Burley Livestock Auction",
           "Clovis Livestock Auction (USDA)",
@@ -846921,11 +847823,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 326.9249164786929,
+        "average": 326.8039724192517,
         "low": 56.0,
         "high": 1350.0,
-        "observation_count": 3198,
-        "head_count": 32806.0,
+        "observation_count": 3207,
+        "head_count": 32849.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -846956,11 +847858,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 232.12083333333337,
+        "average": 234.86674796747968,
         "low": 138.25,
         "high": 266.6,
-        "observation_count": 17,
-        "head_count": 96.0,
+        "observation_count": 18,
+        "head_count": 123.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -846985,11 +847887,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 203.04882352941175,
+        "average": 201.65722222222223,
         "low": 148.0,
         "high": 242.0,
-        "observation_count": 12,
-        "head_count": 51.0,
+        "observation_count": 13,
+        "head_count": 54.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847042,11 +847944,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 154.402,
+        "average": 153.71619047619046,
         "low": 140.0,
         "high": 179.0,
-        "observation_count": 8,
-        "head_count": 20.0,
+        "observation_count": 9,
+        "head_count": 21.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -847147,11 +848049,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 476.2203807106599,
-        "low": 359.7,
+        "average": 475.68283544303796,
+        "low": 263.89,
         "high": 533.33,
-        "observation_count": 16,
-        "head_count": 394.0,
+        "observation_count": 17,
+        "head_count": 395.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847205,11 +848107,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 364.9723617339313,
+        "average": 364.92762686567164,
         "low": 265.19,
         "high": 398.5,
-        "observation_count": 16,
-        "head_count": 669.0,
+        "observation_count": 17,
+        "head_count": 670.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847234,11 +848136,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 318.9595662100457,
+        "average": 318.6316400911162,
         "low": 150.0,
         "high": 353.75,
-        "observation_count": 16,
-        "head_count": 438.0,
+        "observation_count": 17,
+        "head_count": 439.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847263,11 +848165,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 292.4907339449541,
+        "average": 292.4565296803653,
         "low": 160.0,
         "high": 325.26,
-        "observation_count": 17,
-        "head_count": 218.0,
+        "observation_count": 18,
+        "head_count": 219.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847292,11 +848194,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 259.37197044334977,
+        "average": 259.48541463414637,
         "low": 190.0,
         "high": 307.17,
-        "observation_count": 15,
-        "head_count": 203.0,
+        "observation_count": 16,
+        "head_count": 205.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847321,11 +848223,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 226.6131219512195,
+        "average": 225.87995260663507,
         "low": 164.75,
         "high": 297.58,
-        "observation_count": 16,
-        "head_count": 205.0,
+        "observation_count": 17,
+        "head_count": 211.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847350,11 +848252,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 353.03510102580043,
+        "average": 351.47202453987734,
         "low": 130.0,
         "high": 533.33,
-        "observation_count": 165,
-        "head_count": 3217.0,
+        "observation_count": 174,
+        "head_count": 3260.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847379,11 +848281,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 227.22821917808218,
+        "average": 231.84515151515154,
         "low": 138.25,
         "high": 266.6,
         "observation_count": 14,
-        "head_count": 73.0,
+        "head_count": 99.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847408,11 +848310,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 191.91864864864866,
+        "average": 190.87475,
         "low": 148.0,
         "high": 228.75,
-        "observation_count": 9,
-        "head_count": 37.0,
+        "observation_count": 10,
+        "head_count": 40.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847465,7 +848367,7 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 153.10736842105263,
+        "average": 152.3178947368421,
         "low": 140.0,
         "high": 161.0,
         "observation_count": 7,
@@ -847474,7 +848376,7 @@
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -847568,17 +848470,18 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 461.80946428571434,
-        "low": 359.7,
-        "high": 503.29,
+        "average": 444.60707920792083,
+        "low": 263.89,
+        "high": 497.5,
         "observation_count": 13,
-        "head_count": 280.0,
+        "head_count": 202.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -847596,11 +848499,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 410.81870418848166,
+        "average": 403.43019386106624,
         "low": 346.11,
-        "high": 442.36,
-        "observation_count": 13,
-        "head_count": 764.0,
+        "high": 418.32,
+        "observation_count": 12,
+        "head_count": 619.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847624,17 +848527,18 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 364.1888102893891,
+        "average": 364.82832432432434,
         "low": 265.19,
         "high": 378.78,
         "observation_count": 13,
-        "head_count": 622.0,
+        "head_count": 555.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -847652,17 +848556,18 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 320.10615012106535,
-        "low": 238.7,
-        "high": 353.75,
+        "average": 302.75847826086954,
+        "low": 175.0,
+        "high": 334.25,
         "observation_count": 13,
-        "head_count": 413.0,
+        "head_count": 276.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -847680,11 +848585,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 294.60643564356434,
+        "average": 284.5261437908497,
         "low": 160.0,
-        "high": 325.26,
+        "high": 323.95,
         "observation_count": 14,
-        "head_count": 202.0,
+        "head_count": 153.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847709,11 +848614,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 259.03210526315786,
+        "average": 250.73386206896555,
         "low": 190.0,
         "high": 307.17,
         "observation_count": 12,
-        "head_count": 171.0,
+        "head_count": 145.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847738,11 +848643,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 215.78754838709676,
+        "average": 213.51967532467532,
         "low": 164.75,
         "high": 297.58,
         "observation_count": 13,
-        "head_count": 155.0,
+        "head_count": 154.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847767,11 +848672,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 349.1031364124597,
+        "average": 336.8354937473049,
         "low": 130.0,
-        "high": 503.29,
+        "high": 497.5,
         "observation_count": 135,
-        "head_count": 2793.0,
+        "head_count": 2319.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847796,11 +848701,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 232.12083333333337,
+        "average": 234.86674796747968,
         "low": 138.25,
         "high": 266.6,
-        "observation_count": 17,
-        "head_count": 96.0,
+        "observation_count": 18,
+        "head_count": 123.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847825,11 +848730,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 203.04882352941175,
+        "average": 201.65722222222223,
         "low": 148.0,
         "high": 242.0,
-        "observation_count": 12,
-        "head_count": 51.0,
+        "observation_count": 13,
+        "head_count": 54.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -847882,11 +848787,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 154.402,
+        "average": 153.71619047619046,
         "low": 140.0,
         "high": 179.0,
-        "observation_count": 8,
-        "head_count": 20.0,
+        "observation_count": 9,
+        "head_count": 21.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -847987,11 +848892,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 476.2203807106599,
-        "low": 359.7,
+        "average": 475.68283544303796,
+        "low": 263.89,
         "high": 533.33,
-        "observation_count": 16,
-        "head_count": 394.0,
+        "observation_count": 17,
+        "head_count": 395.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -848045,11 +848950,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 364.9723617339313,
+        "average": 364.92762686567164,
         "low": 265.19,
         "high": 398.5,
-        "observation_count": 16,
-        "head_count": 669.0,
+        "observation_count": 17,
+        "head_count": 670.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -848074,11 +848979,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 318.9595662100457,
+        "average": 318.6316400911162,
         "low": 150.0,
         "high": 353.75,
-        "observation_count": 16,
-        "head_count": 438.0,
+        "observation_count": 17,
+        "head_count": 439.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -848103,11 +849008,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 292.4907339449541,
+        "average": 292.4565296803653,
         "low": 160.0,
         "high": 325.26,
-        "observation_count": 17,
-        "head_count": 218.0,
+        "observation_count": 18,
+        "head_count": 219.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -848132,11 +849037,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 259.37197044334977,
+        "average": 259.48541463414637,
         "low": 190.0,
         "high": 307.17,
-        "observation_count": 15,
-        "head_count": 203.0,
+        "observation_count": 16,
+        "head_count": 205.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -848161,11 +849066,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 226.6131219512195,
+        "average": 225.87995260663507,
         "low": 164.75,
         "high": 297.58,
-        "observation_count": 16,
-        "head_count": 205.0,
+        "observation_count": 17,
+        "head_count": 211.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -848190,11 +849095,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 353.03510102580043,
+        "average": 351.47202453987734,
         "low": 130.0,
         "high": 533.33,
-        "observation_count": 165,
-        "head_count": 3217.0,
+        "observation_count": 174,
+        "head_count": 3260.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -851009,11 +851914,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 317.5,
+        "average": 316.25,
         "low": 312.5,
         "high": 320.0,
-        "observation_count": 3,
-        "head_count": 285.0,
+        "observation_count": 2,
+        "head_count": 190.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -851033,11 +851938,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 317.5,
+        "average": 316.25,
         "low": 312.5,
         "high": 320.0,
-        "observation_count": 3,
-        "head_count": 285.0,
+        "observation_count": 2,
+        "head_count": 190.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -851617,11 +852522,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 534.476076555024,
-        "low": 487.5,
+        "average": 537.4387755102041,
+        "low": 492.0,
         "high": 602.5,
-        "observation_count": 35,
-        "head_count": 209.0,
+        "observation_count": 33,
+        "head_count": 196.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -851642,11 +852547,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 463.4119373776908,
-        "low": 412.5,
+        "average": 464.960824742268,
+        "low": 413.0,
         "high": 532.5,
-        "observation_count": 46,
-        "head_count": 511.0,
+        "observation_count": 43,
+        "head_count": 485.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -851692,11 +852597,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 358.21880998080616,
+        "average": 357.85258964143424,
         "low": 315.0,
         "high": 400.0,
-        "observation_count": 37,
-        "head_count": 521.0,
+        "observation_count": 34,
+        "head_count": 502.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -851717,11 +852622,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 325.65524193548384,
+        "average": 324.98945147679325,
         "low": 310.0,
         "high": 343.0,
-        "observation_count": 21,
-        "head_count": 248.0,
+        "observation_count": 20,
+        "head_count": 237.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -851790,11 +852695,11 @@
         "source_record_types": [
           "auction_lot_average"
         ],
-        "average": 413.31672369546624,
+        "average": 413.37130894667257,
         "low": 284.0,
         "high": 620.0,
-        "observation_count": 184,
-        "head_count": 2338.0,
+        "observation_count": 175,
+        "head_count": 2269.0,
         "markets": [
           "Burley Livestock Auction",
           "Marana Stockyards"
@@ -852090,11 +852995,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 241.9510576923077,
+        "average": 241.5111004784689,
         "low": 117.0,
         "high": 317.5,
-        "observation_count": 29,
-        "head_count": 208.0,
+        "observation_count": 30,
+        "head_count": 209.0,
         "markets": [
           "Cattlemen's Livestock Auction (USDA)",
           "Clovis Livestock Auction (USDA)",
@@ -852290,6 +853195,30 @@
         "record_type": "auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "365",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Western",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "365",
         "weight_cohort": "200-299",
         "weight_low": 200,
         "weight_high": 299,
@@ -852365,11 +853294,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 458.83483106796115,
+        "average": 458.7989108910891,
         "low": 150.0,
         "high": 1246.84,
-        "observation_count": 407,
-        "head_count": 5150.0,
+        "observation_count": 408,
+        "head_count": 5151.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852439,11 +853368,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 353.09693264056415,
+        "average": 353.0778051948052,
         "low": 140.0,
         "high": 875.0,
-        "observation_count": 326,
-        "head_count": 5389.0,
+        "observation_count": 327,
+        "head_count": 5390.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852513,11 +853442,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 300.3085960874568,
+        "average": 300.24502298850575,
         "low": 150.0,
         "high": 355.0,
-        "observation_count": 106,
-        "head_count": 869.0,
+        "observation_count": 107,
+        "head_count": 870.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852550,11 +853479,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 275.1026,
+        "average": 274.94670658682634,
         "low": 115.5,
         "high": 330.0,
-        "observation_count": 64,
-        "head_count": 500.0,
+        "observation_count": 65,
+        "head_count": 501.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852587,11 +853516,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 399.10023639714717,
+        "average": 399.0537778400897,
         "low": 115.5,
         "high": 1250.0,
-        "observation_count": 1975,
-        "head_count": 24958.0,
+        "observation_count": 1981,
+        "head_count": 24964.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852648,11 +853577,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 233.41519553072627,
+        "average": 233.0411235955056,
         "low": 117.0,
         "high": 279.25,
         "observation_count": 26,
-        "head_count": 179.0,
+        "head_count": 178.0,
         "markets": [
           "Cattlemen's Livestock Auction (USDA)",
           "Clovis Livestock Auction (USDA)",
@@ -852660,7 +853589,8 @@
           "Producers Livestock Jerome, ID",
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
-          "Santa Teresa Livestock Auction (USDA)"
+          "Santa Teresa Livestock Auction (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -852798,15 +853728,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 164.66666666666666,
-        "low": 145.0,
+        "average": 168.6,
+        "low": 165.0,
         "high": 169.5,
-        "observation_count": 3,
-        "head_count": 6.0,
+        "observation_count": 2,
+        "head_count": 5.0,
         "markets": [
           "Lebanon Auction Yard",
-          "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Jerome, ID"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -852831,6 +853760,30 @@
         "head_count": 1.0,
         "markets": [
           "Producers Livestock Jerome, ID"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Western",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "90",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -852880,11 +853833,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 472.8737882262997,
+        "average": 472.441601866252,
         "low": 165.0,
         "high": 1200.0,
-        "observation_count": 265,
-        "head_count": 2616.0,
+        "observation_count": 262,
+        "head_count": 2572.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852916,11 +853869,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 450.5282780554293,
+        "average": 450.12885406922356,
         "low": 150.0,
         "high": 1246.84,
-        "observation_count": 341,
-        "head_count": 4402.0,
+        "observation_count": 338,
+        "head_count": 4276.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852932,7 +853885,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -852952,11 +853906,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 394.57632678571434,
+        "average": 393.8838626843926,
         "low": 117.0,
         "high": 1250.0,
-        "observation_count": 324,
-        "head_count": 5600.0,
+        "observation_count": 323,
+        "head_count": 5491.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -852988,11 +853942,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 345.7153978865646,
+        "average": 345.3222848338102,
         "low": 140.0,
         "high": 875.0,
-        "observation_count": 266,
-        "head_count": 4637.0,
+        "observation_count": 263,
+        "head_count": 4543.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853004,7 +853958,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -853024,11 +853979,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 316.8186722173532,
+        "average": 316.6694451901566,
         "low": 118.5,
         "high": 367.81,
-        "observation_count": 169,
-        "head_count": 2282.0,
+        "observation_count": 167,
+        "head_count": 2235.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853060,11 +854015,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 291.114597875569,
+        "average": 290.97772307692304,
         "low": 150.0,
         "high": 343.0,
         "observation_count": 89,
-        "head_count": 659.0,
+        "head_count": 650.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853075,7 +854030,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -853095,11 +854051,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 266.099057591623,
+        "average": 265.3203743315508,
         "low": 115.5,
         "high": 325.0,
         "observation_count": 56,
-        "head_count": 382.0,
+        "head_count": 374.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853110,7 +854066,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -853130,11 +854087,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 390.55277149643706,
+        "average": 390.0140689889385,
         "low": 115.5,
         "high": 1250.0,
-        "observation_count": 1643,
-        "head_count": 21050.0,
+        "observation_count": 1631,
+        "head_count": 20612.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853146,7 +854103,8 @@
           "Producers Livestock Vale, OR",
           "Roswell Livestock Auction (USDA)",
           "Santa Teresa Livestock Auction (USDA)",
-          "Toppenish Livestock Commission (USDA)"
+          "Toppenish Livestock Commission (USDA)",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -853191,11 +854149,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 241.9510576923077,
+        "average": 241.5111004784689,
         "low": 117.0,
         "high": 317.5,
-        "observation_count": 29,
-        "head_count": 208.0,
+        "observation_count": 30,
+        "head_count": 209.0,
         "markets": [
           "Cattlemen's Livestock Auction (USDA)",
           "Clovis Livestock Auction (USDA)",
@@ -853391,6 +854349,30 @@
         "record_type": "auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "all",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Western",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "all",
         "weight_cohort": "200-299",
         "weight_low": 200,
         "weight_high": 299,
@@ -853466,11 +854448,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 403.3868109266202,
+        "average": 403.37293166238214,
         "low": 150.0,
         "high": 1246.84,
-        "observation_count": 767,
-        "head_count": 9335.0,
+        "observation_count": 768,
+        "head_count": 9336.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853540,11 +854522,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 317.4061080695073,
+        "average": 317.39808639771513,
         "low": 140.0,
         "high": 875.0,
-        "observation_count": 586,
-        "head_count": 8402.0,
+        "observation_count": 587,
+        "head_count": 8403.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853614,11 +854596,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 269.1763292117465,
+        "average": 269.1576602316602,
         "low": 138.0,
         "high": 355.0,
-        "observation_count": 144,
-        "head_count": 1294.0,
+        "observation_count": 145,
+        "head_count": 1295.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853651,11 +854633,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 273.99574468085103,
+        "average": 273.8471042471042,
         "low": 115.5,
         "high": 332.5,
-        "observation_count": 66,
-        "head_count": 517.0,
+        "observation_count": 67,
+        "head_count": 518.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853688,11 +854670,11 @@
           "third_party_auction_weighted_average",
           "usda_auction"
         ],
-        "average": 362.1090756979897,
+        "average": 362.0861707168152,
         "low": 115.5,
         "high": 1250.0,
-        "observation_count": 3449,
-        "head_count": 40939.0,
+        "observation_count": 3455,
+        "head_count": 40945.0,
         "markets": [
           "Burley Livestock Auction",
           "Cattlemen's Livestock Auction (USDA)",
@@ -853723,11 +854705,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.6972727272727,
+        "average": 257.4414705882353,
         "low": 117.0,
         "high": 279.25,
-        "observation_count": 7,
-        "head_count": 33.0,
+        "observation_count": 8,
+        "head_count": 34.0,
         "markets": [
           "Lebanon Auction Yard",
           "Producers Livestock Jerome, ID",
@@ -853904,6 +854886,30 @@
         "record_type": "third_party_auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "365",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Western",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "third_party_auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "365",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -853939,11 +854945,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 439.34219482120835,
-        "low": 308.73,
+        "average": 439.1383374384236,
+        "low": 273.81,
         "high": 476.87,
-        "observation_count": 16,
-        "head_count": 811.0,
+        "observation_count": 17,
+        "head_count": 812.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -853997,11 +855003,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 352.71218244803697,
-        "low": 276.69,
+        "average": 352.5937139561707,
+        "low": 250.0,
         "high": 375.96,
-        "observation_count": 16,
-        "head_count": 866.0,
+        "observation_count": 17,
+        "head_count": 867.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854055,11 +855061,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 302.35262068965517,
+        "average": 301.9597945205479,
         "low": 237.5,
         "high": 331.75,
-        "observation_count": 14,
-        "head_count": 145.0,
+        "observation_count": 15,
+        "head_count": 146.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -854083,11 +855089,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 280.6805154639175,
+        "average": 279.8266326530612,
         "low": 115.5,
         "high": 297.34,
-        "observation_count": 14,
-        "head_count": 97.0,
+        "observation_count": 15,
+        "head_count": 98.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -854111,11 +855117,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 388.3594653179191,
+        "average": 388.04343912290824,
         "low": 115.5,
         "high": 570.46,
-        "observation_count": 144,
-        "head_count": 3460.0,
+        "observation_count": 150,
+        "head_count": 3466.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854140,15 +855146,16 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.91347826086957,
+        "average": 259.13681818181817,
         "low": 117.0,
         "high": 279.25,
         "observation_count": 6,
-        "head_count": 23.0,
+        "head_count": 22.0,
         "markets": [
           "Lebanon Auction Yard",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854272,15 +855279,14 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 164.66666666666666,
-        "low": 145.0,
+        "average": 168.6,
+        "low": 165.0,
         "high": 169.5,
-        "observation_count": 3,
-        "head_count": 6.0,
+        "observation_count": 2,
+        "head_count": 5.0,
         "markets": [
           "Lebanon Auction Yard",
-          "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Jerome, ID"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854316,17 +855322,41 @@
         "record_type": "third_party_auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "90",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Western",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "third_party_auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "90",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 505.09898305084744,
+        "average": 505.6235609756098,
         "low": 406.09,
         "high": 540.0,
-        "observation_count": 12,
-        "head_count": 236.0,
+        "observation_count": 11,
+        "head_count": 205.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854350,17 +855380,18 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 439.2242627737226,
-        "low": 308.73,
+        "average": 433.6608888888889,
+        "low": 273.81,
         "high": 476.87,
         "observation_count": 13,
-        "head_count": 685.0,
+        "head_count": 585.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854378,11 +855409,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 393.86650497512437,
+        "average": 388.2842158273381,
         "low": 225.24,
-        "high": 429.46,
-        "observation_count": 13,
-        "head_count": 804.0,
+        "high": 425.17,
+        "observation_count": 12,
+        "head_count": 695.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854406,17 +855437,18 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 353.8463808322825,
-        "low": 276.69,
+        "average": 352.79529247910864,
+        "low": 250.0,
         "high": 375.96,
         "observation_count": 13,
-        "head_count": 793.0,
+        "head_count": 718.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854434,11 +855466,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 310.644192139738,
+        "average": 309.0855958549223,
         "low": 118.5,
         "high": 334.21,
-        "observation_count": 13,
-        "head_count": 229.0,
+        "observation_count": 12,
+        "head_count": 193.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854462,16 +855494,17 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 302.46255319148935,
+        "average": 302.6174117647059,
         "low": 237.5,
         "high": 331.75,
         "observation_count": 11,
-        "head_count": 94.0,
+        "head_count": 85.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854489,16 +855522,17 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 266.491,
+        "average": 259.63166666666666,
         "low": 115.5,
         "high": 296.67,
         "observation_count": 11,
-        "head_count": 50.0,
+        "head_count": 42.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854516,17 +855550,18 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 387.3306434134778,
+        "average": 383.1333359133127,
         "low": 115.5,
         "high": 540.0,
-        "observation_count": 116,
-        "head_count": 2953.0,
+        "observation_count": 113,
+        "head_count": 2584.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
           "Producers Livestock Jerome, ID",
-          "Producers Livestock Vale, OR"
+          "Producers Livestock Vale, OR",
+          "Twin Falls Livestock Commission"
         ],
         "average_method": "head_weighted_all_observations"
       },
@@ -854544,11 +855579,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 260.6972727272727,
+        "average": 257.4414705882353,
         "low": 117.0,
         "high": 279.25,
-        "observation_count": 7,
-        "head_count": 33.0,
+        "observation_count": 8,
+        "head_count": 34.0,
         "markets": [
           "Lebanon Auction Yard",
           "Producers Livestock Jerome, ID",
@@ -854725,6 +855760,30 @@
         "record_type": "third_party_auction_weighted_average",
         "corriente_origin": "not_applicable",
         "period_days": "all",
+        "weight_cohort": "1900-1999",
+        "weight_low": 1900,
+        "weight_high": 1999,
+        "source_record_types": [
+          "third_party_auction_weighted_average"
+        ],
+        "average": 119.0,
+        "low": 119.0,
+        "high": 119.0,
+        "observation_count": 1,
+        "head_count": 1.0,
+        "markets": [
+          "Twin Falls Livestock Commission"
+        ],
+        "average_method": "head_weighted_all_observations"
+      },
+      {
+        "state": "Western",
+        "region": null,
+        "category": "Feeder steer",
+        "price_unit": "USD/cwt",
+        "record_type": "third_party_auction_weighted_average",
+        "corriente_origin": "not_applicable",
+        "period_days": "all",
         "weight_cohort": "300-399",
         "weight_low": 300,
         "weight_high": 399,
@@ -854760,11 +855819,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 439.34219482120835,
-        "low": 308.73,
+        "average": 439.1383374384236,
+        "low": 273.81,
         "high": 476.87,
-        "observation_count": 16,
-        "head_count": 811.0,
+        "observation_count": 17,
+        "head_count": 812.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854818,11 +855877,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 352.71218244803697,
-        "low": 276.69,
+        "average": 352.5937139561707,
+        "low": 250.0,
         "high": 375.96,
-        "observation_count": 16,
-        "head_count": 866.0,
+        "observation_count": 17,
+        "head_count": 867.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -854876,11 +855935,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 302.35262068965517,
+        "average": 301.9597945205479,
         "low": 237.5,
         "high": 331.75,
-        "observation_count": 14,
-        "head_count": 145.0,
+        "observation_count": 15,
+        "head_count": 146.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -854904,11 +855963,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 280.6805154639175,
+        "average": 279.8266326530612,
         "low": 115.5,
         "high": 297.34,
-        "observation_count": 14,
-        "head_count": 97.0,
+        "observation_count": 15,
+        "head_count": 98.0,
         "markets": [
           "Lebanon Auction Yard",
           "Northwest Livestock Commission",
@@ -854932,11 +855991,11 @@
         "source_record_types": [
           "third_party_auction_weighted_average"
         ],
-        "average": 388.3594653179191,
+        "average": 388.04343912290824,
         "low": 115.5,
         "high": 570.46,
-        "observation_count": 144,
-        "head_count": 3460.0,
+        "observation_count": 150,
+        "head_count": 3466.0,
         "markets": [
           "Burley Livestock Auction",
           "Lebanon Auction Yard",
@@ -858138,11 +859197,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 504.37923353878074,
+        "average": 506.07448688324047,
         "low": 425.0,
         "high": 599.0,
-        "observation_count": 118,
-        "head_count": 16387.0,
+        "observation_count": 106,
+        "head_count": 14714.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -858162,11 +859221,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 422.25749840459474,
+        "average": 422.2373876986869,
         "low": 355.0,
         "high": 486.0,
-        "observation_count": 14,
-        "head_count": 1567.0,
+        "observation_count": 13,
+        "head_count": 1447.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -858186,11 +859245,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 353.3791208791209,
+        "average": 359.93682310469313,
         "low": 332.5,
         "high": 402.5,
-        "observation_count": 4,
-        "head_count": 364.0,
+        "observation_count": 3,
+        "head_count": 277.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -858258,11 +859317,11 @@
         "source_record_types": [
           "video_lot_contract"
         ],
-        "average": 488.9015760524646,
+        "average": 490.1128141883956,
         "low": 310.0,
         "high": 599.0,
-        "observation_count": 144,
-        "head_count": 18908.0,
+        "observation_count": 130,
+        "head_count": 17028.0,
         "markets": [
           "Overland Stock Yard"
         ],
@@ -862209,7 +863268,7 @@
   "qa_report_url": "data/market_data_qa.json",
   "quarantine_report_url": "data/quarantine_observations.json",
   "qa_summary": {
-    "market_records_accepted": 21037,
+    "market_records_accepted": 21054,
     "market_records_rejected": 11000,
     "cow_records_accepted": 949,
     "cow_records_rejected": 693
